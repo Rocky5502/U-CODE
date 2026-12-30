@@ -474,13 +474,14 @@ def plotting():
     except ImportError:
         raise ValidationError("rendering requires locally installed matplotlib, NumPy, and Pillow") from None
     chosen = None
-    for family in ("Arial", "Helvetica"):
+    # Matplotlib ships DejaVu Sans even on minimal Linux installations.
+    for family in ("Arial", "Helvetica", "DejaVu Sans"):
         try:
             chosen = (family, Path(font_manager.findfont(family, fallback_to_default=False)))
             break
         except ValueError:
             pass
-    require(chosen is not None, "rendering requires an installed Arial or Helvetica font")
+    require(chosen is not None, "rendering requires Arial, Helvetica or DejaVu Sans")
     family, font_path = chosen
     versions = {"python": platform.python_version(), "matplotlib": matplotlib.__version__,
                 "numpy": numpy.__version__, "pillow": PIL.__version__,

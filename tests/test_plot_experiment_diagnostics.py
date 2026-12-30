@@ -475,7 +475,8 @@ class RenderingTests(unittest.TestCase):
             plot.render_bundle(composed, solver, second, inputs, census=census)
             self.assertEqual(len(manifest["figures"]), 12)
             self.assertEqual(manifest["rendering_versions"]["backend"].lower(), "agg")
-            self.assertIn(manifest["rendering_versions"]["font_family"], ("Arial", "Helvetica"))
+            self.assertIn(manifest["rendering_versions"]["font_family"],
+                          ("Arial", "Helvetica", "DejaVu Sans"))
             for path in first.iterdir():
                 with self.subTest(file=path.name):
                     raw = path.read_bytes()
