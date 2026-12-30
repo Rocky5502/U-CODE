@@ -35,6 +35,8 @@ def commands(check=False,workers=1):
                  'window_study','task_uncertainty','new_patterns','mbpp_control',
                  'mbpp_balance','cf_replication','livebench','evidence_tables'):
         yield name,suffix
+    for name in ('heldout_model', 'proposal_budget', 'target_overlap'):
+        yield name,suffix
     yield 'verify_frozen_reports',['--check']
 
 

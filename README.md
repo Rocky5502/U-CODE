@@ -18,7 +18,7 @@ export PYTHONPATH=src
 python -m scripts.replay_testing_study --workers 4
 ```
 
-The command rebuilds 44 reports in `dist/study/` and checks their digests.
+The command rebuilds 47 reports in `dist/study/` and checks their digests.
 The original repair and release project below has its own prospective protocol.
 
 > **Research prototype — not a validated repair agent.** U-CODE studies whether an LLM coding agent should **generate/repair another candidate** or **acquire additional correlated evidence** about candidates, then **release or abstain**, under independently constrained resources. No measured real-task U-CODE improvement, task admission, risk guarantee or six-model benchmark is claimed.

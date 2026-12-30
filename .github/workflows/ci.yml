@@ -27,7 +27,7 @@ jobs:
           python -m scripts.check_code2inv_index
           python -m scripts.run_contract_benchmark
           python -m scripts.evaluate_formal_verification
-      - name: Reproduce the 44 frozen reports from local reductions
+      - name: Reproduce the 47 frozen reports from local reductions
         if: matrix.python-version == '3.12'
         run: python -m scripts.replay_testing_study --workers 2
       - name: Cross-audit S05-S10 source-ledger fidelity, 120 PRs, Go/PHP, six-model cards and manuscript (NO real trials)

@@ -14,7 +14,7 @@ python -m scripts.replay_testing_study --workers 4
 python -m scripts.verify_frozen_reports --check
 ```
 
-The first command rebuilds 44 files under `dist/study/` and verifies them
+The first command rebuilds 47 files under `dist/study/` and verifies them
 against [the frozen digests](../data/frozen_reports.json). The second checks
 existing files without rebuilding them. Use one worker on a small machine.
 Start with `evidence_tables.csv` for the matched comparisons and
@@ -57,6 +57,23 @@ matched earlier LiveCodeBench records by question and test fingerprints.
 The independent score is undefined. No result here establishes correctness
 outside the recorded inputs. See [data sources and terms](../data/ATTRIBUTION.md).
 
+## Holding out one model
+
+For each target, the other four models choose a single test by maximizing
+their mean within-model Gini disagreement. Empty panels contribute zero.
+Each source recodes hidden outputs by order of first occurrence so that the
+selector sees only equality. The target never votes. A mask contributes
+whenever the target has a wrong survivor.
+
+The replay writes three additional reports in `dist/study/`.
+
+- `heldout_model.json` compares four sources with one random source.
+- `proposal_budget.json` gives both policies 16 attempts. It averages
+  over all four-slot subsets of each source, counting rejected proposals
+  and duplicates against the budget.
+- `target_overlap.json` checks which pairs of held-out failures can
+  outweigh the gain in the number of detected voters.
+
 ## Optional tools
 
 ```sh
@@ -64,6 +81,7 @@ python -m pip install -e '.[admission,verification]' 'pytest>=7,<9' -r requireme
 python -m pytest -q -rs
 python -m scripts.plot_mechanism
 python -m scripts.plot_transfer
+python -m scripts.plot_proposal_budget
 ```
 
 The plotters write PDF and SVG files to `dist/figures/` after replay.
