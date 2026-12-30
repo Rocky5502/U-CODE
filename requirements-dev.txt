@@ -1,3 +1,4 @@
-# Offline development/unit test environment.
-# All existing tests use Python's unittest/stdlib; no pytest or model engine needed.
+# Development and test environment.
+# Pytest is used by the current fixture- and parameterization-based suite.
 -r requirements.txt
+pytest>=7,<9

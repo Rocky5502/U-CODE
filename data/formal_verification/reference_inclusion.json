@@ -1,0 +1,41 @@
+{
+  "binary": {
+    "absent": "601/1365",
+    "guarded_absent": "176/455",
+    "guarded_present": "43/91",
+    "panels": 14560,
+    "panels_with_shared_error": 1600,
+    "present": "167/273",
+    "replacement_control": {
+      "decreases": 0,
+      "increases": 13920,
+      "panels": 14560,
+      "with_reference": "25/42",
+      "without_reference": "601/1365"
+    },
+    "strict_increases": 12160,
+    "uniform": "1/3",
+    "wrong": 43680
+  },
+  "experiment": "reference_inclusion_v1",
+  "mutation": {
+    "absent": "1976/3339",
+    "guarded_absent": "6283/13356",
+    "guarded_present": "325/636",
+    "panels": 21,
+    "panels_with_shared_error": 7,
+    "present": "107/159",
+    "replacement_control": {
+      "decreases": 0,
+      "increases": 16,
+      "panels": 17,
+      "with_reference": "2009236421/2677114440",
+      "without_reference": "652891/1021020"
+    },
+    "strict_increases": 14,
+    "uniform": "37/106",
+    "wrong": 159
+  },
+  "scope": "post hoc synthetic controls with one query per nonempty panel",
+  "weighting": "wrong behaviors pooled for insertion, panels equally weighted for replacement"
+}

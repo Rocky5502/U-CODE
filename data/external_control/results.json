@@ -1,0 +1,396 @@
+{
+  "benchmark_id": "exercism_integer_finite_contract_control_v1",
+  "benchmark_json_sha256": "d41cc53ae73f389f0823af90fb317278c6fd3e24fe8dafdf4b376d422ebe4798",
+  "limitations": [
+    "Published examples are public and provide no sealed evaluation set.",
+    "Finite-domain reference outputs are computed by local mathematical definitions, not independently authenticated oracles.",
+    "The fixed candidate set is hand-selected and too small for model-performance or population-level claims.",
+    "Only single integer inputs and integer outputs on explicitly bounded domains are included."
+  ],
+  "method": "fixed allowlisted candidates compared with published examples and exhaustive local finite-domain references",
+  "nonreference_candidate_count": 5,
+  "nonreference_candidates_matching_public_observations": 1,
+  "provider_calls": 0,
+  "report_schema_version": 1,
+  "source_code_executed": false,
+  "source_revision": "21db81a6072fafbf9986f10a8abd6c64613cbff8",
+  "sparse_compatible_candidates_failing_finite_domain": 1,
+  "sparse_false_accept_task_ids": [
+    "sum_multiples_3_5"
+  ],
+  "task_count": 5,
+  "tasks": [
+    {
+      "candidates": [
+        {
+          "candidate_id": "reference",
+          "domain_size": 64,
+          "first_domain_mismatch": null,
+          "matches_entire_finite_domain": true,
+          "matches_public_observations": true,
+          "public_observation_count": 7,
+          "public_observation_mismatch_count": 0,
+          "public_observation_mismatches": []
+        },
+        {
+          "candidate_id": "exponent_off_by_one",
+          "domain_size": 64,
+          "first_domain_mismatch": {
+            "actual": 2,
+            "expected": 1,
+            "input": 1
+          },
+          "matches_entire_finite_domain": false,
+          "matches_public_observations": false,
+          "public_observation_count": 7,
+          "public_observation_mismatch_count": 7,
+          "public_observation_mismatches": [
+            {
+              "actual": 2,
+              "case_id": "grains_on_square_1",
+              "expected": 1,
+              "input": 1
+            },
+            {
+              "actual": 4,
+              "case_id": "grains_on_square_2",
+              "expected": 2,
+              "input": 2
+            },
+            {
+              "actual": 8,
+              "case_id": "grains_on_square_3",
+              "expected": 4,
+              "input": 3
+            },
+            {
+              "actual": 16,
+              "case_id": "grains_on_square_4",
+              "expected": 8,
+              "input": 4
+            },
+            {
+              "actual": 65536,
+              "case_id": "grains_on_square_16",
+              "expected": 32768,
+              "input": 16
+            },
+            {
+              "actual": 4294967296,
+              "case_id": "grains_on_square_32",
+              "expected": 2147483648,
+              "input": 32
+            },
+            {
+              "actual": 18446744073709551616,
+              "case_id": "grains_on_square_64",
+              "expected": 9223372036854775808,
+              "input": 64
+            }
+          ]
+        }
+      ],
+      "domain_size": 64,
+      "domain_start": 1,
+      "domain_stop": 64,
+      "public_observation_count": 7,
+      "public_observation_coverage": 0.109375,
+      "source_example_mismatches": [],
+      "source_examples_match_local_reference": true,
+      "task_id": "grains_square"
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "reference",
+          "domain_size": 100,
+          "first_domain_mismatch": null,
+          "matches_entire_finite_domain": true,
+          "matches_public_observations": true,
+          "public_observation_count": 3,
+          "public_observation_mismatch_count": 0,
+          "public_observation_mismatches": []
+        },
+        {
+          "candidate_id": "square_of_sum",
+          "domain_size": 100,
+          "first_domain_mismatch": {
+            "actual": 1,
+            "expected": 0,
+            "input": 1
+          },
+          "matches_entire_finite_domain": false,
+          "matches_public_observations": false,
+          "public_observation_count": 3,
+          "public_observation_mismatch_count": 3,
+          "public_observation_mismatches": [
+            {
+              "actual": 1,
+              "case_id": "difference_of_squares_1",
+              "expected": 0,
+              "input": 1
+            },
+            {
+              "actual": 225,
+              "case_id": "difference_of_squares_5",
+              "expected": 170,
+              "input": 5
+            },
+            {
+              "actual": 25502500,
+              "case_id": "difference_of_squares_100",
+              "expected": 25164150,
+              "input": 100
+            }
+          ]
+        }
+      ],
+      "domain_size": 100,
+      "domain_start": 1,
+      "domain_stop": 100,
+      "public_observation_count": 3,
+      "public_observation_coverage": 0.03,
+      "source_example_mismatches": [],
+      "source_examples_match_local_reference": true,
+      "task_id": "difference_of_squares"
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "reference",
+          "domain_size": 32,
+          "first_domain_mismatch": null,
+          "matches_entire_finite_domain": true,
+          "matches_public_observations": true,
+          "public_observation_count": 3,
+          "public_observation_mismatch_count": 0,
+          "public_observation_mismatches": []
+        },
+        {
+          "candidate_id": "odd_step_add_one",
+          "domain_size": 32,
+          "first_domain_mismatch": {
+            "actual": 3,
+            "expected": 7,
+            "input": 3
+          },
+          "matches_entire_finite_domain": false,
+          "matches_public_observations": false,
+          "public_observation_count": 3,
+          "public_observation_mismatch_count": 1,
+          "public_observation_mismatches": [
+            {
+              "actual": 5,
+              "case_id": "even_and_odd_steps",
+              "expected": 9,
+              "input": 12
+            }
+          ]
+        }
+      ],
+      "domain_size": 32,
+      "domain_start": 1,
+      "domain_stop": 32,
+      "public_observation_count": 3,
+      "public_observation_coverage": 0.09375,
+      "source_example_mismatches": [],
+      "source_examples_match_local_reference": true,
+      "task_id": "collatz_steps"
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "reference",
+          "domain_size": 32,
+          "first_domain_mismatch": null,
+          "matches_entire_finite_domain": true,
+          "matches_public_observations": true,
+          "public_observation_count": 3,
+          "public_observation_mismatch_count": 0,
+          "public_observation_mismatches": []
+        },
+        {
+          "candidate_id": "sum_factor_streams_independently",
+          "domain_size": 32,
+          "first_domain_mismatch": {
+            "actual": 75,
+            "expected": 60,
+            "input": 16
+          },
+          "matches_entire_finite_domain": false,
+          "matches_public_observations": true,
+          "public_observation_count": 3,
+          "public_observation_mismatch_count": 0,
+          "public_observation_mismatches": []
+        }
+      ],
+      "domain_size": 32,
+      "domain_start": 1,
+      "domain_stop": 32,
+      "public_observation_count": 3,
+      "public_observation_coverage": 0.09375,
+      "source_example_mismatches": [],
+      "source_examples_match_local_reference": true,
+      "task_id": "sum_multiples_3_5"
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "reference",
+          "domain_size": 20,
+          "first_domain_mismatch": null,
+          "matches_entire_finite_domain": true,
+          "matches_public_observations": true,
+          "public_observation_count": 20,
+          "public_observation_mismatch_count": 0,
+          "public_observation_mismatches": []
+        },
+        {
+          "candidate_id": "index_shift_plus_one",
+          "domain_size": 20,
+          "first_domain_mismatch": {
+            "actual": 3,
+            "expected": 2,
+            "input": 1
+          },
+          "matches_entire_finite_domain": false,
+          "matches_public_observations": false,
+          "public_observation_count": 20,
+          "public_observation_mismatch_count": 20,
+          "public_observation_mismatches": [
+            {
+              "actual": 3,
+              "case_id": "first_twenty_primes_01",
+              "expected": 2,
+              "input": 1
+            },
+            {
+              "actual": 5,
+              "case_id": "first_twenty_primes_02",
+              "expected": 3,
+              "input": 2
+            },
+            {
+              "actual": 7,
+              "case_id": "first_twenty_primes_03",
+              "expected": 5,
+              "input": 3
+            },
+            {
+              "actual": 11,
+              "case_id": "first_twenty_primes_04",
+              "expected": 7,
+              "input": 4
+            },
+            {
+              "actual": 13,
+              "case_id": "first_twenty_primes_05",
+              "expected": 11,
+              "input": 5
+            },
+            {
+              "actual": 17,
+              "case_id": "first_twenty_primes_06",
+              "expected": 13,
+              "input": 6
+            },
+            {
+              "actual": 19,
+              "case_id": "first_twenty_primes_07",
+              "expected": 17,
+              "input": 7
+            },
+            {
+              "actual": 23,
+              "case_id": "first_twenty_primes_08",
+              "expected": 19,
+              "input": 8
+            },
+            {
+              "actual": 29,
+              "case_id": "first_twenty_primes_09",
+              "expected": 23,
+              "input": 9
+            },
+            {
+              "actual": 31,
+              "case_id": "first_twenty_primes_10",
+              "expected": 29,
+              "input": 10
+            },
+            {
+              "actual": 37,
+              "case_id": "first_twenty_primes_11",
+              "expected": 31,
+              "input": 11
+            },
+            {
+              "actual": 41,
+              "case_id": "first_twenty_primes_12",
+              "expected": 37,
+              "input": 12
+            },
+            {
+              "actual": 43,
+              "case_id": "first_twenty_primes_13",
+              "expected": 41,
+              "input": 13
+            },
+            {
+              "actual": 47,
+              "case_id": "first_twenty_primes_14",
+              "expected": 43,
+              "input": 14
+            },
+            {
+              "actual": 53,
+              "case_id": "first_twenty_primes_15",
+              "expected": 47,
+              "input": 15
+            },
+            {
+              "actual": 59,
+              "case_id": "first_twenty_primes_16",
+              "expected": 53,
+              "input": 16
+            },
+            {
+              "actual": 61,
+              "case_id": "first_twenty_primes_17",
+              "expected": 59,
+              "input": 17
+            },
+            {
+              "actual": 67,
+              "case_id": "first_twenty_primes_18",
+              "expected": 61,
+              "input": 18
+            },
+            {
+              "actual": 71,
+              "case_id": "first_twenty_primes_19",
+              "expected": 67,
+              "input": 19
+            },
+            {
+              "actual": 73,
+              "case_id": "first_twenty_primes_20",
+              "expected": 71,
+              "input": 20
+            }
+          ]
+        }
+      ],
+      "domain_size": 20,
+      "domain_start": 1,
+      "domain_stop": 20,
+      "public_observation_count": 20,
+      "public_observation_coverage": 1.0,
+      "source_example_mismatches": [],
+      "source_examples_match_local_reference": true,
+      "task_id": "nth_prime_1_to_20"
+    }
+  ],
+  "total_finite_domain_points": 248,
+  "total_public_observations": 36
+}

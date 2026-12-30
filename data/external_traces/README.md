@@ -1,0 +1,11 @@
+# CoSPlay output classes
+
+Source is [Hu et al., CoSPlay](https://arxiv.org/abs/2605.23491), 2026, [pinned dataset](https://huggingface.co/datasets/yomi017/CosPlay/tree/0e7ad9d91c40694dd156e464f38aa7d3ace83735). The dataset card identifies MIT terms. Underlying problem statements and programs remain with their respective owners. This analysis contains count data and equality classes only. No prompts, candidate text, literal inputs or output strings are included.
+
+We selected the ten run 0 Codeforces shards of Seed-Coder-8B-Instruct. Each chunk records its path, revision and source digests. The optional network importer reads JSON as data, checks release metadata, discards program text and keeps only derived measurements. It validates cached reductions against fixed digests. Use a fresh directory containing the scripts to rebuild from upstream.
+
+Each test input may contain many cases. The answer vector defines class zero in each column. Other integers are anonymous equivalence classes local to one column. Comparison uses whitespace-delimited tokens. We check consistency with recorded Boolean outcomes. We use benchmark test fields, excluding the separately generated test fields. These are finite recorded outcomes with no independent review of judge completeness. Task hashes detect repeated question text.
+
+Checks run in order. Require 16 rows, aligned input and reference arrays and distinct nonempty input strings. Require at least three inputs and exact alignment of every execution and flag row. Drop rows containing missing outputs or recognized errors, invalid flags or inconsistent pass flags. Only complete rows enter the study. These filters can change measured performance.
+
+From the project root run `python -m scripts.external_traces` for one and three visible cases, then `python -m scripts.voter_swap` for the fixed-width comparison. In each swap, reserve one wrong vector for scoring, designate another for replacement, and compare before and after substituting the correct vector. The same query scores both common voters and the reserved behavior. Aggregate equally over roles, then over eligible masks, then tasks. Repeated masks and swaps do not create independent tasks.

@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "status": "adapter_registry_no_live_calls",
+  "providers": [
+    {
+      "provider_id": "openai",
+      "api_style": "openai_responses",
+      "model_env_var": "UCODE_OPENAI_MODEL",
+      "api_key_env_var": "OPENAI_API_KEY",
+      "supports_logprobs": false,
+      "default_base_url": "https://api.openai.com/v1"
+    },
+    {
+      "provider_id": "anthropic",
+      "api_style": "anthropic_messages",
+      "model_env_var": "UCODE_ANTHROPIC_MODEL",
+      "api_key_env_var": "ANTHROPIC_API_KEY",
+      "supports_logprobs": false,
+      "default_base_url": "https://api.anthropic.com"
+    },
+    {
+      "provider_id": "google",
+      "api_style": "gemini_interactions",
+      "model_env_var": "UCODE_GOOGLE_MODEL",
+      "api_key_env_var": "GOOGLE_API_KEY",
+      "supports_logprobs": false,
+      "default_base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "default_endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+      "request_store": false
+    },
+    {
+      "provider_id": "deepseek",
+      "api_style": "openai_compatible",
+      "model_env_var": "UCODE_DEEPSEEK_MODEL",
+      "api_key_env_var": "DEEPSEEK_API_KEY",
+      "endpoint_env_var": "UCODE_DEEPSEEK_BASE_URL",
+      "supports_logprobs": false,
+      "default_base_url": "https://api.deepseek.com"
+    },
+    {
+      "provider_id": "moonshot_kimi",
+      "api_style": "openai_compatible",
+      "model_env_var": "UCODE_KIMI_MODEL",
+      "api_key_env_var": "MOONSHOT_API_KEY",
+      "endpoint_env_var": "UCODE_KIMI_BASE_URL",
+      "supports_logprobs": false,
+      "default_base_url": "https://api.moonshot.ai/v1",
+      "endpoint_required_for_region_selection": true
+    },
+    {
+      "provider_id": "qwen",
+      "api_style": "openai_compatible",
+      "model_env_var": "UCODE_QWEN_MODEL",
+      "api_key_env_var": "DASHSCOPE_API_KEY",
+      "endpoint_env_var": "UCODE_QWEN_BASE_URL",
+      "supports_logprobs": false,
+      "default_base_url": null,
+      "endpoint_required_for_region_selection": true
+    }
+  ],
+  "policy": "No calls occur during tests. The runner makes one HTTPS request only when explicitly invoked with --live-api, never retries billable calls automatically, records redacted failure receipts, and never stores API keys. Model IDs and regional endpoints must be frozen before experiments. Missing log probabilities are unavailable, not zero. Gemini uses the currently recommended Interactions API with store=false; provider-side retention and training policies still require review.",
+  "cloudrouter": {
+    "origin": "https://console.cloudrouter.online/v1",
+    "api_style": "openai_compatible",
+    "provider_ids": [
+      "openai",
+      "anthropic",
+      "google",
+      "deepseek",
+      "moonshot_kimi",
+      "qwen"
+    ],
+    "model_file": "Private-API/Models.txt",
+    "credential_file": "Private-API/CloudRouter.txt",
+    "automatic_retry": false
+  }
+}

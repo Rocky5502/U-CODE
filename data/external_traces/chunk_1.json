@@ -1,0 +1,1348 @@
+{
+  "blob": "d0c0e6a35270c7ef07c439e9021ae070bf382b64",
+  "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_1.json",
+  "revision": "0e7ad9d91c40694dd156e464f38aa7d3ace83735",
+  "sha256": "0d32721a711bc633e7d333f99a4deefe78203c98df70d7b39a6ab97c9a6d563a",
+  "tasks": [
+    {
+      "attempted": 16,
+      "m": 7,
+      "partitions": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 11
+      },
+      "task_hash": "e23a1cf4a8e595949788924362a92ad975b62cd8b1e1dfd9201cca50cd0c4747"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "e2d5ce5733c9c0e5e10aa8af5d8cad9cc6c41079f7ace6f7310bf9257d8b0eea"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "e14eb47fe446f9127c0c7a19170dac72f99adf7e7713c71ca5276b334e073919"
+    },
+    {
+      "attempted": 16,
+      "m": 3,
+      "partitions": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          8,
+          2,
+          1
+        ],
+        [
+          9,
+          1,
+          2
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 7
+      },
+      "task_hash": "38b5c347503159fdbbf74189b195d8ff85cacf931f675dc1475f1f38d82e5a5c"
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 13,
+      "task_hash": "24b5359d9c1508bb5a6d8864fefb7301cbe53458c3ae5993196e0cd18d02c5a3"
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 18,
+      "task_hash": "10d9b3332c9cb632d1ba411bff27698ec30a07615d38b6092934a37cc0d84fbb"
+    },
+    {
+      "attempted": 16,
+      "m": 7,
+      "partitions": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          5,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          0,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          6,
+          5,
+          4,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          5,
+          6,
+          6,
+          5,
+          4,
+          4,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          7,
+          6,
+          5,
+          5,
+          3
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 1
+      },
+      "task_hash": "0abe2716fc16285fb4596e81fbdaff710265db89c8ba0d7f0491b7a3211b91bf"
+    },
+    {
+      "attempted": 16,
+      "m": 8,
+      "partitions": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          0,
+          1,
+          1,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          0,
+          1,
+          1,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          5,
+          0,
+          3,
+          3,
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          6,
+          0,
+          4,
+          4,
+          6,
+          5,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          7,
+          0,
+          4,
+          5,
+          6,
+          6,
+          6
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 7
+      },
+      "task_hash": "aac7857b404afaa4ac7720046566c46e7d9977a923bba7f95155e0ca4490facd"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "ae75a250c5c1ceea90ecc7928ebd0a2722235a15efa57e9074ba485d4963428f"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "a7f110a8f236efe8b4b97e53c95321e85a5ebc646cad61436a98c2aa9b162530"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "b90b2bac5f430845e6b96e8d5b6ac38d5207cacea6c85d9c01f84ba378401d17"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "8d0f45ccd28f0130997b5fe5e7cc1afbfc76fa61c5f7090890c6ff941b2f27d2"
+    },
+    {
+      "attempted": 16,
+      "m": 3,
+      "partitions": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 4
+      },
+      "task_hash": "d7d2950fcaf9cd715f645e7f600ed9555e1a04b5e52c431dc2947b0ec8522198"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "1ae8d88b47e6cc18e7bf46c9c2c418f70207d03dbb6040bf24ebda00b1a9d514"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "c2808aa76a11692fc5000db63e58dacb91305073f3beb1d7e7b4941620ed1bb7"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "09a4b0146bfb79302e3c7eeb3d9aa8dc3855e0d847d32fc6ce02fb2e12855f5b"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "f5cb5a8d7e08d147eade7ad9af16eed092933483d2ac2c4f6d727bab18e1afdb"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "088e40b58cd12480febf7ccb3ab1d271fae99b41e7d848dfab57659b097f701e"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "4f58507648fafd0daf221ca2602c6a1c90d8a753d510af39471a64ffa3343f7c"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "18b806d3d7a8c4b0e3c8d0b9275bd1d1aba5e7fb43d9badf6496ace9aafd563f"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "9089bedddbd62e8f6c811e99fd06c8f8940c8605c06d48f08fdb3d4520d46ad4"
+    },
+    {
+      "attempted": 16,
+      "m": 4,
+      "partitions": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          2,
+          2
+        ],
+        [
+          5,
+          5,
+          3,
+          3
+        ],
+        [
+          6,
+          6,
+          0,
+          0
+        ],
+        [
+          7,
+          7,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          8,
+          8,
+          0,
+          0
+        ],
+        [
+          9,
+          3,
+          0,
+          0
+        ],
+        [
+          10,
+          8,
+          0,
+          0
+        ],
+        [
+          11,
+          9,
+          4,
+          4
+        ],
+        [
+          12,
+          7,
+          2,
+          2
+        ],
+        [
+          9,
+          3,
+          0,
+          0
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 2
+      },
+      "task_hash": "01b3f8ba3def3070f553a678f383d4115b1a3f1b0f19fc58f5440ba09033a40e"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "5c182550fef4859086c44727dc6b4f7f2be8cb8210e952aaf5b8db88b6e842ab"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "429dd5c5b5d103a4d7eb3ef9a90e96506034be256ecbdce7f220efa47b79dba0"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "4059a7347bdde50a560189e78ad0b8eb95bad8944df097089ad43e4a7d387c90"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "f6e64fc13d6ba3564db6c89c1f596bfd927a20fd10af0af5bdb16b94b0770ab6"
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 18,
+      "task_hash": "28c06bf89fc707e7ea1545f9ace628ef6f04bb1a5b588b57adb1cdfaeeacb428"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "7127ffaab0f3045a2c3978847c8f7fd4f7fe2c980017f31fa722027fcf981608"
+    },
+    {
+      "attempted": 16,
+      "m": 5,
+      "partitions": [
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          5
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          6
+        ],
+        [
+          4,
+          0,
+          4,
+          0,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          5,
+          1,
+          4
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          4
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 1
+      },
+      "task_hash": "5d301cb789f5e48af8cb725e210bb2e3234dd4bc8cbd50dc6104448289177102"
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 12,
+      "task_hash": "7c15d56bf8b4bc83bc91feac8f18ed81c6aae3f4ca3f2884547b3844f252156c"
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 9,
+      "task_hash": "f6a28b47501fd236e751cfa45c8eb44d5c18a39dfce05ff039375769e5c81363"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "2560421cfe538660ccef1ca12a4d71b8288148d73d2bea8e4c5800d6acfc4253"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "f34526cd7700ee72f119f82892ae7219447d420270e1a7ef1e2b15239b3b64bf"
+    },
+    {
+      "attempted": 16,
+      "m": 8,
+      "partitions": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          2,
+          4,
+          5,
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          4,
+          5,
+          6,
+          5,
+          5,
+          6
+        ],
+        [
+          0,
+          5,
+          5,
+          6,
+          7,
+          6,
+          6,
+          7
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          6,
+          0,
+          8,
+          7,
+          7,
+          8
+        ],
+        [
+          3,
+          0,
+          6,
+          0,
+          9,
+          8,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          1,
+          7,
+          10,
+          9,
+          8,
+          9
+        ],
+        [
+          0,
+          0,
+          5,
+          8,
+          11,
+          10,
+          9,
+          10
+        ],
+        [
+          5,
+          6,
+          2,
+          9,
+          12,
+          11,
+          10,
+          11
+        ],
+        [
+          3,
+          1,
+          2,
+          10,
+          2,
+          12,
+          11,
+          12
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          8,
+          5,
+          6,
+          2,
+          13,
+          12,
+          13
+        ]
+      ],
+      "rejected": {},
+      "task_hash": "d1e41a6d4fde0f0f6e23ef1c580d6f9a4377ac6b8457a697608cd1da8bd8123c"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "6e44e07385d0cdce1a18ad5acc685eb41f4159de511c95c8a7955b0df7c3311a"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "25cf26f987a99a1d3619c18aa1e956de33a0e87a5132fd53d5e2deab39d23ecc"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "e8a951f61fa0faddead8b780a0fe0de5e48a0b2b04d8e752d6b63a8b33f5172d"
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 20,
+      "task_hash": "8e11c90777f3fef8d921bcc32dd34f05c752abd4004eea9d9395beb7f88630df"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "c4a3b30b3b0d366ded86d86885eb01def3c3e2c83a11b448c01f48766867f468"
+    },
+    {
+      "attempted": 16,
+      "m": 6,
+      "partitions": [
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          3,
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          3,
+          0,
+          4,
+          0,
+          3
+        ],
+        [
+          5,
+          1,
+          0,
+          5,
+          0,
+          5
+        ]
+      ],
+      "rejected": {
+        "missing_or_error": 1
+      },
+      "task_hash": "53124625efcf3cd93a3a9c8d4d6476b4c45c344eddfed533980d4c6319832fd0"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "df4ac245abc9ab052fa4c9cbd8c3ca45496141155b9865b2667cb715ae3a5745"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "5e21a77e8339bf36329cc9b1d4fd033dcab56a89121a5215862ff3af51882e3a"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "c09033c7d32993f3f65b1bf999f41dfd22b60421f3419596348593ec9977d0a7"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "6bb954d8efcf8846ad9bd3bf9e48927c0b1eb49c2fd5503ea9132bca9eb8f4d2"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "4d7f55651bef7644aa0a92ef69e143d64a6f72608a9e861825b0fe217125577a"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 1,
+      "task_hash": "b16e1e067619c74a2cc8a851a64daac09378db9464d9555d2d0fca2169f3a56b"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "9927c09cf365846c541c2002d7befa858c1fab8119275874fbd889606b82e8da"
+    },
+    {
+      "attempted": 16,
+      "excluded": "fewer_than_three",
+      "m": 2,
+      "task_hash": "946865a4f96ab7611f92bbc375eab04cdac920c830aee2187bbda6d1c3106fbe"
+    },
+    {
+      "attempted": 16,
+      "m": 8,
+      "partitions": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          4,
+          4,
+          0,
+          3,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          4,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          5,
+          0,
+          1,
+          0,
+          3,
+          3
+        ]
+      ],
+      "rejected": {},
+      "task_hash": "6b78fef570634b7e0b71c824e9ce3818e38126835f59d5d469b9256afb4ed02b"
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 9,
+      "task_hash": "0f64800f4abd839be19bd13c0db2f54edaba8084ae3135bdbe4f10df61d23505"
+    }
+  ]
+}

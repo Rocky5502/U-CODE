@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0",
+  "study_id": "ucode_contract_verification",
+  "status": "prospective_no_qualified_tasks_or_results",
+  "research_questions": [
+    {
+      "id": "RQ1",
+      "question": "When a finite-domain contract omits an input, can a deliberately constructed candidate pass the visible contract while failing the full intent, and what verdict changes follow from strengthening the contract?",
+      "primary_metrics": [
+        "sparse-contract survival",
+        "exact-contract failure",
+        "paired omission effect",
+        "false-proof fraction among sparse-passing candidates",
+        "wrong-candidate count over all assigned candidate instances",
+        "empty and unanimous committee counts"
+      ],
+      "split": "group-disjoint held-out test where independently adjudicated tasks are available"
+    },
+    {
+      "id": "RQ2",
+      "question": "On a frozen committee of visible-contract passers, how do equal-budget one-query policies trade off conditional average detection against a stated worst-case inspection floor?",
+      "primary_metrics": [
+        "response-level detection",
+        "distinct-behavior detection",
+        "minimum one-point-error detection probability",
+        "floor-guarantee status by policy",
+        "query spend",
+        "empty and unanimous committee counts"
+      ],
+      "split": "matched task, contract, candidate panel, and query budget"
+    },
+    {
+      "id": "RQ3",
+      "question": "Is the preregistered calibrated release rule feasible at the available lineage count, and what evidence would be required before it can claim risk control and correct-release retention?",
+      "primary_metrics": [
+        "group risk",
+        "correct-release retention",
+        "coverage",
+        "abstention",
+        "wrong releases prevented when a threshold is feasible",
+        "calibration feasibility"
+      ],
+      "split": "threshold selected on calibration groups and evaluated on untouched test groups"
+    },
+    {
+      "id": "RQ4",
+      "question": "What resource, failure, missingness, and policy-accounting patterns are observed in each recorded panel and stratum?",
+      "primary_metrics": [
+        "tokens",
+        "API calls",
+        "verifier calls",
+        "CPU and wall time",
+        "service and parser failures",
+        "timeouts",
+        "stratified policy outcomes",
+        "observed-versus-missing telemetry"
+      ],
+      "split": "provider and benchmark strata reported separately with task or lineage clustering"
+    }
+  ],
+  "provider_panel": [
+    {
+      "provider_id": "openai",
+      "model_id": null,
+      "model_revision": null
+    },
+    {
+      "provider_id": "anthropic",
+      "model_id": null,
+      "model_revision": null
+    },
+    {
+      "provider_id": "google",
+      "model_id": null,
+      "model_revision": null
+    },
+    {
+      "provider_id": "deepseek",
+      "model_id": null,
+      "model_revision": null
+    },
+    {
+      "provider_id": "moonshot_kimi",
+      "model_id": null,
+      "model_revision": null
+    },
+    {
+      "provider_id": "qwen",
+      "model_id": null,
+      "model_revision": null
+    }
+  ],
+  "policy_arms": [
+    "ucode_calibrated_selective_verification",
+    "verify_all",
+    "single_model_unverified",
+    "self_consistency",
+    "cross_provider_vote",
+    "uncertainty_selective_without_formal_evidence",
+    "ucode_without_specification_signal"
+  ],
+  "calibration_and_thresholding": {
+    "score_fit": "isotonic risk mapping fitted on train groups only",
+    "threshold_selection": "Bonferroni-corrected exact one-sided binomial test on calibration groups",
+    "risk_bound_method": "exact_binomial_bonferroni",
+    "risk_unit": "probability an accepted lineage group contains at least one incorrect accepted assignment",
+    "default_target_group_risk": 0.1,
+    "confidence": 0.95,
+    "test_labels_used_for_selection": false,
+    "minimum_correct_retention_for_primary_comparison": 0.9,
+    "threshold_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "threshold_grid_status": "fixed_before_calibration_labels_are_accessed",
+    "confidence_family": "Bonferroni across registered policy slots and fixed threshold grid",
+    "risk_guarantee_scope": {
+      "eligible_selective_arms": [
+        "ucode_calibrated_selective_verification",
+        "ucode_without_specification_signal"
+      ],
+      "unthresholded_comparator": "verify_all",
+      "diagnostic_only_arms": [
+        "single_model_unverified",
+        "self_consistency",
+        "cross_provider_vote",
+        "uncertainty_selective_without_formal_evidence"
+      ],
+      "familywise_slots": 7,
+      "diagnostic_risk_claim": false
+    }
+  },
+  "split_policy": {
+    "unit": "original task family and repository or source lineage",
+    "sampling_frame": "Prospective single-cohort model. Sample independent lineages from one fixed population. Analyze separate benchmark populations descriptively until their sampling design is frozen.",
+    "group_exposure": "One binary any-error observation per accepted lineage, arm and threshold across all assigned models, draws, tasks and variants.",
+    "required_splits": [
+      "train",
+      "calibration",
+      "test"
+    ],
+    "group_overlap_allowed": false,
+    "model_revisions_frozen_before_test": true,
+    "test_oracle_hidden_from_policies": true,
+    "benchmark_weights": "One cohort with weight one. No pooling across independently curated benchmarks.",
+    "assignments_per_lineage": {
+      "intents": 1,
+      "providers": 6,
+      "draws_per_provider": 3,
+      "variants_per_draw": 2,
+      "maximum_per_policy": 36
+    },
+    "pilot_excluded_from_confirmatory_analysis": true
+  },
+  "resource_vector": [
+    "input_tokens",
+    "output_tokens",
+    "api_calls",
+    "verifier_calls",
+    "verifier_cpu_seconds",
+    "wall_seconds",
+    "estimated_usd"
+  ],
+  "candidate_benchmarks": [
+    {
+      "benchmark_id": "code2inv",
+      "status": "catalog_only",
+      "role": "loop invariant synthesis and verification",
+      "source": "https://github.com/PL-ML/code2inv",
+      "required_before_use": [
+        "freeze revision",
+        "audit benchmark and source licenses",
+        "reconstruct exact task split",
+        "independently validate verifier oracle"
+      ],
+      "metadata_tree": "336a7063ae0d6313a6993dfb897766d01d5ba41a"
+    },
+    {
+      "benchmark_id": "svcomp_2026_reachsafety",
+      "status": "catalog_only",
+      "role": "C reach-safety tasks with explicit verifier outcomes",
+      "source": "https://gitlab.com/sosy-lab/benchmarking/sv-benchmarks",
+      "required_before_use": [
+        "freeze svcomp26 revision",
+        "audit per-task licenses",
+        "pin verifier and solver",
+        "document completeness bounds",
+        "isolate execution"
+      ]
+    },
+    {
+      "benchmark_id": "ucode_synthetic_smoke",
+      "status": "bundled_smoke",
+      "role": "offline schema, calibration, and CLI tests only",
+      "source": "data/formal_verification/synthetic_cases.jsonl",
+      "required_before_use": [
+        "never count as empirical paper evidence"
+      ]
+    },
+    {
+      "benchmark_id": "contract_pairs_v1",
+      "status": "bundled_smoke",
+      "role": "paired finite-domain engineering diagnostic",
+      "source": "data/formal_verification/contract_pairs/tasks.jsonl",
+      "required_before_use": [
+        "exclude deterministic controls from empirical claims"
+      ]
+    },
+    {
+      "benchmark_id": "vericodebench",
+      "status": "catalog_only",
+      "role": "candidate generated implementations and self-specification study",
+      "source": "https://arxiv.org/abs/2609.39568",
+      "required_before_use": [
+        "freeze task revision and rights",
+        "review independent intent oracles",
+        "identify disjoint lineages",
+        "audit proof replay and isolation"
+      ]
+    }
+  ],
+  "baseline_fidelity": {
+    "status": "not_yet_audited",
+    "rule": "Review the seven implementation-study policies on common units. Compare published invariant synthesis methods only on separate eligible tasks."
+  },
+  "admission": {
+    "qualified_tasks": 0,
+    "qualified_oracles": 0,
+    "live_api_runs": 0,
+    "formal_verifier_runs": 0,
+    "results_measured": false,
+    "paper_claims_of_improvement_allowed": false,
+    "scope": "Confirmatory external study only. Excludes pilot API requests, first-party diagnostics and SMT cross-checks."
+  },
+  "nearest_prior_art": {
+    "paper": "Clause2Inv: A Generate-Combine-Check Framework for Loop Invariant Inference",
+    "venue": "ISSTA 2025",
+    "doi": "10.1145/3728920",
+    "implication": "The paper must distinguish risk-calibrated selective release and cost allocation from prior LLM-based invariant generation and counterexample-guided checking. The baseline requires source-faithful reproduction."
+  },
+  "primary_comparator": "verify_all",
+  "inferential_plan": {
+    "paired_endpoint": "wrong_releases_prevented_at_minimum_correct_retention",
+    "cluster_resampling_unit": "original task/source lineage group",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 2027,
+    "confidence_interval": "two-sided percentile cluster bootstrap",
+    "status": "prospective_parameters_must_be_frozen_before_test_oracle_unsealing",
+    "secondary_endpoint": "accepted_and_correct_per_assigned_pair",
+    "negative_control": "expected excess prevention over uniform independent retention at the observed correct-release retention",
+    "zero_correct_baseline": "retention and excess undefined",
+    "missing_released_label": "suppress paired estimates, give marginal identification ranges",
+    "retention_role": "test reporting criterion only, no threshold tuning",
+    "bootstrap_rule": "resample lineages with replacement, recalculate ratios of totals, suppress intervals if any resample has undefined denominator"
+  },
+  "diagnostics": {
+    "paired_omission_effect": "mean((sparse_gate - full_gate) * (1 - is_correct)) on identical candidates",
+    "verify_all_rule": "all replay-eligible proofs, no learned threshold",
+    "calibration_feasibility": "ceil(log(delta / (registered_arms * grid_size)) / log(1 - target_group_risk)) for zero erroneous groups",
+    "risk_target_fallback": "abstain when no feasible threshold exists",
+    "hoeffding": "sensitivity only",
+    "witness_audit": "Exploratory, choose one input from distinct proved behaviors before consulting the oracle. Compare to smallest free input and uniform random selection.",
+    "witness_audit_exploration_floor": 0.5,
+    "witness_audit_query_budget": 1,
+    "witness_audit_budget_note": "Guarded and uniform rules spend one additional answer when a query is available. Greedy disagreement may abstain when all observed gains are zero."
+  },
+  "secondary_study": {
+    "policy": "clause2inv_generate_combine_check",
+    "scope": "Separate invariant synthesis study only. No threshold search or pooled comparison with generated implementations.",
+    "status": "not_reproduced"
+  }
+}

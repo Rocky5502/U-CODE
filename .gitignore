@@ -24,6 +24,14 @@ coverage.xml
 .env
 .env.*
 !.env.example
+/Private-API/
+*.env
+/paper/issta/
+/data/column_counts.json
+/data/formal_verification/dafnybench_panel_manifest.json
+/data/external_control/humaneval_panel_manifest.json
+/data/external_control/humaneval_query_pool*.json
+/data/external_control/mbppplus_screen_manifest.json
 *.safetensors
 *.gguf
 *.pt

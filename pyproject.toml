@@ -28,6 +28,7 @@ classifiers = [
 # Ed25519 verification of OFFLINE external-review evidence claims only;
 # no public CI task admission, no private keys or model inference.
 admission = ["cryptography>=43,<50"]
+verification = ["z3-solver==4.13.3.0"]
 
 [project.urls]
 Homepage = "https://github.com/Rocky5502/U-CODE"
@@ -40,3 +41,7 @@ ucode = "ucode.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

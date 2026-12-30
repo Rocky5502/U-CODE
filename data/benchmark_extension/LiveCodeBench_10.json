@@ -1,0 +1,867 @@
+{
+  "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_10.json",
+  "revision": "0e7ad9d91c40694dd156e464f38aa7d3ace83735",
+  "source": {
+    "chunk": 10,
+    "dataset": "LiveCodeBench",
+    "sha256": "9198d3628bf97011b56ac11c8e71ab83b2ea84f0bfdba4f91a6b1b44a4a6a293",
+    "size": 35675812
+  },
+  "tasks": [
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "7358ad67bbca0a5b8c5ee20e24fc3332983d4eb8ccb24aa37999e2af19db4251",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "rejected": {
+          "missing_or_error": 13
+        }
+      },
+      "task_hash": "edc0f57bc1f09e0d5531dcc4296cbab1de2151ab1ae8a1078675bfaebb45f166",
+      "test_hash": "d23d71d1e1f14e92f4a0db714453e5e8134385ae9761f97ef85ccf67c6fa82ef",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "duplicate_inputs",
+      "m": 25,
+      "normalized": "0000075e1fbef6f9962a5cb02583eda579f348c3585e5856728f24450ca4398f",
+      "task_hash": "aa5493705a257ba0fcebf84eb41d1a9697e2a83847699de6ee3c234995131281",
+      "test_hash": "dc18cf722b00d827aeaae55f011896988efde71325f6f9cf241e6f7f95c2253e",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "43eb2f92ce362b0e9dd3179128d036c02dc895cab38fcb42889c650bf90d4043",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [],
+        "rejected": {
+          "missing_or_error": 16
+        }
+      },
+      "task_hash": "90df0f3be5240b6860090945251579ac267aad8357838860c5acd3f4530c654c",
+      "test_hash": "fe7dc8881af89a875321f5e65fa4fb77da4c23b53be34e5da461c7f8aaa9a481",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "15d5ef961123d7d21439a9abdb7a561180d0afcd16fd4817b20a03b915719629",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "rejected": {
+          "missing_or_error": 15
+        }
+      },
+      "task_hash": "2de414d9bd943601cbe956d1bfd3969c52ea1a818d85f632b3be3b430769d779",
+      "test_hash": "f04e1723a4e61d5909a2dea4cb02cdbc516926c30dc483c89807671b910219f0",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "8baf39b11a9adb7d9d3ee95fab37f729e16cda5bf8420b09579787170d09eaa2",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "rejected": {
+          "missing_or_error": 10
+        }
+      },
+      "task_hash": "6f7d256e0ecfe862482a4d047ad50a3339cc6b567614da15dd55729654834f25",
+      "test_hash": "f7b27a72338d2333db2ac45b1047f0954f14eb1a17f499f755fd48e704974a11",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "7024bc78a789f4c173165d9bb55d87c1901e87b72046cf05aaebdff345a42ca6",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "rejected": {}
+      },
+      "task_hash": "d2f546976779489b157c21f8a1ca08f3ce6c53d82e2b6f87dfad9fb3a8235339",
+      "test_hash": "dcb9a62444007f1f6a6eb397dfa6289af24828fdde66ae3e36defc567e6614f7",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "0bcaaecda6605c2a3f97063746159eeab3ded4c301e3a620d563303d4df46d04",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "rejected": {
+          "missing_or_error": 14
+        }
+      },
+      "task_hash": "01f61d2a1ca0f7b54e0c26ea542684a0ff79c53e9ac36dcd4872f263c61e760a",
+      "test_hash": "ea7f9eeabfd549a51c5e39e23c02c8e91f399393a975594ef73635f97b98b490",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "c19c895da6c26234f61bc01762529514e80c64913941878c7f133ed4644c697e",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            0,
+            3
+          ],
+          [
+            4,
+            5,
+            2,
+            2,
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "rejected": {
+          "missing_or_error": 2
+        }
+      },
+      "task_hash": "189a5e8c6551304208e93dd722990a160d0e91367a75a3628ac5a1d78f38e3c2",
+      "test_hash": "d3c96105b2a3ab494d6f92bef8783800b7e1f14b1fa7e3ddf3fd358b3bd4166a",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 16,
+      "normalized": "ee8e062ea7d40a03f49501bf2c130aa15ba697eba0440e9fa64efec6931828d0",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "rejected": {
+          "missing_or_error": 9
+        }
+      },
+      "task_hash": "f8214bc2befcfc507b36ac390f66dd808d2632e2907b6247336d9dd971c09afa",
+      "test_hash": "8ee3a2152aa0341bd6e91f60bce6e8bf3db25187d2ce77e12b75e480175227fc",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "985cd992261cc2ac447dbd9483066bc37720d3532b299e01aa4d981c16702939",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "rejected": {}
+      },
+      "task_hash": "c4455056d69e018fb5b7ea9ad131e390a57c6da87b4a7698c1f1b5c88375ef8e",
+      "test_hash": "8ebf102fe89a2e280871a975523b3fc0fa9ee6277cd0b853cb4537fd36a6ecaa",
+      "widths": [
+        8
+      ]
+    },
+    {
+      "attempted": 16,
+      "excluded": "unequal_lengths",
+      "m": 25,
+      "normalized": "f65066ecaea4fc1621950133f02c099809e5f415bb3c4ba0810e9baa93e8c6ae",
+      "prefix": {
+        "attempted": 16,
+        "m": 8,
+        "partitions": [],
+        "rejected": {
+          "missing_or_error": 16
+        }
+      },
+      "task_hash": "21569a10396d62005b2a3b8430506363a04714b637672b7f0f503e469bc93f7c",
+      "test_hash": "d0f9934d26cbc943309c89901ab5eba0c3389795a6b2e6d06e27d4e95e2e3fec",
+      "widths": [
+        8
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@ project, not a working autonomous repair service.
 python -m venv .venv
 # Activate the environment for your OS.
 python -m pip install -r requirements-dev.txt
-python -m unittest discover -s tests -v
+python -m pytest -q
 python -m scripts.audit_overleaf_sources
 python -m scripts.check_local_readiness
 ```

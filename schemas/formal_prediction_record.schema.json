@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ucode:schema:formal-prediction-record:1.0",
+  "title": "U-CODE formal-verification policy prediction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assignment_id",
+    "pair_id",
+    "group_id",
+    "task_id",
+    "split",
+    "policy_id",
+    "provider_id",
+    "model_id",
+    "model_revision",
+    "benchmark_id",
+    "raw_risk",
+    "terminal_status",
+    "cost",
+    "proof_obligations_complete",
+    "assumptions_verified",
+    "certificate_replay_passed"
+  ],
+  "properties": {
+    "assignment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pair_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split": {
+      "enum": [
+        "train",
+        "calibration",
+        "test"
+      ]
+    },
+    "policy_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider_id": {
+      "enum": [
+        "openai",
+        "anthropic",
+        "google",
+        "deepseek",
+        "moonshot_kimi",
+        "qwen",
+        "glm",
+        "local_control"
+      ]
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "benchmark_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "raw_risk": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "terminal_status": {
+      "enum": [
+        "proved",
+        "counterexample",
+        "unknown",
+        "timeout",
+        "parse_error",
+        "not_run",
+        "provider_error"
+      ]
+    },
+    "cost": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "provider_request_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "prompt_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "candidate_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "specification_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "verification_receipt_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "proof_obligations_complete": {
+      "type": "boolean"
+    },
+    "assumptions_verified": {
+      "type": "boolean"
+    },
+    "certificate_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "certificate_replay_passed": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "verifier_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "certificate_replay_verifier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "certificate_replay_receipt_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "uncertainty_generation": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "uncertainty_specification": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "uncertainty_verification": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

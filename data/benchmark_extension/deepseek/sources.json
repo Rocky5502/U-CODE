@@ -1,0 +1,117 @@
+{
+  "revision": "0e7ad9d91c40694dd156e464f38aa7d3ace83735",
+  "files": [
+    {
+      "dataset": "CodeContests",
+      "chunk": 0,
+      "size": 11803621,
+      "sha256": "71d1376054a89be10fd5b9693892c625d330fa32aed0103a23f9f3655f173d94",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 1,
+      "size": 13579617,
+      "sha256": "ab27ef109321cb67805e1e13d350e32fb3667be3e9c453e992c355c7a6492b65",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 2,
+      "size": 11776001,
+      "sha256": "867cf454beb6da64d69f38b3e794994e7143a8eaa5b9c17111b0ab78356c5e82",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 3,
+      "size": 15568968,
+      "sha256": "587bea2a71c7c5ccdf0a81a7840c0225874776ccd58618f77a2ecf28a5b84216",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 4,
+      "size": 11979133,
+      "sha256": "a6a9381a217f698465f1d71e94d8aa94cb77712f214ec3bdfb11aeab5eb12d61",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 0,
+      "size": 76012495,
+      "sha256": "7251d0b808930c267cfb22c4a06a6439944d9fe07147eed0952d7be75d6eff83",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 1,
+      "size": 63436263,
+      "sha256": "0be8ef30700e87172d8782e489dd3209d606ebf4f81d54855c1b2422dae4989d",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 2,
+      "size": 63496481,
+      "sha256": "3547b2e38f99cd9ddeecd6109fc1757203948a18c3a014013a78288720a43e2b",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 3,
+      "size": 111308150,
+      "sha256": "d131a4daf1dd18173157ca642263845c7f37de59f6bd789ff3e43c5e92d40010",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 4,
+      "size": 727391259,
+      "sha256": "db6d5211a7abb8801c9ab4521906a5fc8ed10595cd9a0234fbc2d4acf35f7cd3",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 5,
+      "size": 584052912,
+      "sha256": "7a0a7db107f280991b1a8d6d063ef9d79147462afb0de979c063f89124674083",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 6,
+      "size": 673039141,
+      "sha256": "4bb4793e9461ab699ddbe938b91f54bf8a0efa8f25f1ec8742e7bf64786ce3af",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 7,
+      "size": 550088699,
+      "sha256": "41d0be6892720d2edf6425258afa7d925a7da0eeeee799573ddc54d9caf0d887",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 8,
+      "size": 971479007,
+      "sha256": "ed4ecbd6ddf0c4acb21e726fbd19a2e407eded1df50ffd7d5bbad16cdc8854d6",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 9,
+      "size": 399385380,
+      "sha256": "28258cc0f2e6f02bf17e50c13269909e41a1d04cff55e1139f5330cc396f448c",
+      "model": "DeepSeek"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 10,
+      "size": 39187095,
+      "sha256": "4e2d3252131d386046550cb7124f650619a2e64a739ce69480a3d97d4bae1f3f",
+      "model": "DeepSeek"
+    }
+  ]
+}

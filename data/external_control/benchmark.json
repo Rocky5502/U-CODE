@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "benchmark_id": "exercism_integer_finite_contract_control_v1",
+  "source_repository": "https://github.com/exercism/python",
+  "source_revision": "21db81a6072fafbf9986f10a8abd6c64613cbff8",
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "sources": [
+    {
+      "path": "LICENSE",
+      "source_url": "https://github.com/exercism/python/blob/21db81a6072fafbf9986f10a8abd6c64613cbff8/LICENSE",
+      "git_blob": "90e73be03b5e239275cce1821bbd742e63a502a3",
+      "role": "repository license"
+    },
+    {
+      "path": "exercises/practice/grains/grains_test.py",
+      "source_url": "https://github.com/exercism/python/blob/21db81a6072fafbf9986f10a8abd6c64613cbff8/exercises/practice/grains/grains_test.py",
+      "git_blob": "cd2181517485cb20cb429aa2cc7e433819b0db13",
+      "role": "published integer examples for grains.square"
+    },
+    {
+      "path": "exercises/practice/difference-of-squares/difference_of_squares_test.py",
+      "source_url": "https://github.com/exercism/python/blob/21db81a6072fafbf9986f10a8abd6c64613cbff8/exercises/practice/difference-of-squares/difference_of_squares_test.py",
+      "git_blob": "33034c75729f25183fc8a94492c3a5f21068f560",
+      "role": "published integer examples for difference_of_squares"
+    },
+    {
+      "path": "exercises/practice/collatz-conjecture/collatz_conjecture_test.py",
+      "source_url": "https://github.com/exercism/python/blob/21db81a6072fafbf9986f10a8abd6c64613cbff8/exercises/practice/collatz-conjecture/collatz_conjecture_test.py",
+      "git_blob": "713bd784f690c355ba0300ecaf82073a3779d311",
+      "role": "published integer examples for collatz_conjecture.steps"
+    },
+    {
+      "path": "exercises/practice/sum-of-multiples/sum_of_multiples_test.py",
+      "source_url": "https://github.com/exercism/python/blob/21db81a6072fafbf9986f10a8abd6c64613cbff8/exercises/practice/sum-of-multiples/sum_of_multiples_test.py",
+      "git_blob": "0057ee7a7f53b7a686ca3a2deac503bd8a6f20d2",
+      "role": "published examples for sum_of_multiples with factors [3, 5]"
+    },
+    {
+      "path": "exercises/practice/nth-prime/nth_prime_test.py",
+      "source_url": "https://github.com/exercism/python/blob/21db81a6072fafbf9986f10a8abd6c64613cbff8/exercises/practice/nth-prime/nth_prime_test.py",
+      "git_blob": "6f30f30aa0fc640e2d9eae2e715ed52a9d303604",
+      "role": "published integer examples for prime"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "grains_square",
+      "exercise": "grains",
+      "function": "square",
+      "specification": "For square n from 1 through 64, return 1 grain on square 1 and twice the previous square's grains on each next square.",
+      "oracle_id": "grains_square",
+      "domain": {"start": 1, "stop": 64},
+      "source_path": "exercises/practice/grains/grains_test.py",
+      "observations": [
+        {"case_id": "grains_on_square_1", "input": 1, "output": 1},
+        {"case_id": "grains_on_square_2", "input": 2, "output": 2},
+        {"case_id": "grains_on_square_3", "input": 3, "output": 4},
+        {"case_id": "grains_on_square_4", "input": 4, "output": 8},
+        {"case_id": "grains_on_square_16", "input": 16, "output": 32768},
+        {"case_id": "grains_on_square_32", "input": 32, "output": 2147483648},
+        {"case_id": "grains_on_square_64", "input": 64, "output": 9223372036854775808}
+      ],
+      "candidate_ids": ["reference", "exponent_off_by_one"]
+    },
+    {
+      "task_id": "difference_of_squares",
+      "exercise": "difference-of-squares",
+      "function": "difference_of_squares",
+      "specification": "For positive n, return the square of the sum of integers 1 through n minus the sum of their squares.",
+      "oracle_id": "difference_of_squares",
+      "domain": {"start": 1, "stop": 100},
+      "source_path": "exercises/practice/difference-of-squares/difference_of_squares_test.py",
+      "observations": [
+        {"case_id": "difference_of_squares_1", "input": 1, "output": 0},
+        {"case_id": "difference_of_squares_5", "input": 5, "output": 170},
+        {"case_id": "difference_of_squares_100", "input": 100, "output": 25164150}
+      ],
+      "candidate_ids": ["reference", "square_of_sum"]
+    },
+    {
+      "task_id": "collatz_steps",
+      "exercise": "collatz-conjecture",
+      "function": "steps",
+      "specification": "For positive n, repeatedly replace an even value by half of it and an odd value greater than 1 by three times it plus one. Return the number of steps to reach 1.",
+      "oracle_id": "collatz_steps",
+      "domain": {"start": 1, "stop": 32},
+      "source_path": "exercises/practice/collatz-conjecture/collatz_conjecture_test.py",
+      "observations": [
+        {"case_id": "zero_steps_for_one", "input": 1, "output": 0},
+        {"case_id": "even_and_odd_steps", "input": 12, "output": 9},
+        {"case_id": "divide_if_even", "input": 16, "output": 4}
+      ],
+      "candidate_ids": ["reference", "odd_step_add_one"]
+    },
+    {
+      "task_id": "sum_multiples_3_5",
+      "exercise": "sum-of-multiples",
+      "function": "sum_of_multiples(limit, [3, 5])",
+      "specification": "For positive limit, sum each positive integer below limit that is divisible by 3 or 5 exactly once.",
+      "oracle_id": "sum_multiples_3_5",
+      "domain": {"start": 1, "stop": 32},
+      "source_path": "exercises/practice/sum-of-multiples/sum_of_multiples_test.py",
+      "observations": [
+        {"case_id": "no_multiples_within_limit", "input": 1, "output": 0},
+        {"case_id": "one_factor_has_multiples_within_limit", "input": 4, "output": 3},
+        {"case_id": "more_than_one_factor_with_multiples_within_limit", "input": 10, "output": 23}
+      ],
+      "candidate_ids": ["reference", "sum_factor_streams_independently"]
+    },
+    {
+      "task_id": "nth_prime_1_to_20",
+      "exercise": "nth-prime",
+      "function": "prime",
+      "specification": "For n from 1 through 20, return the nth prime, with the first prime indexed by 1.",
+      "oracle_id": "nth_prime_1_to_20",
+      "domain": {"start": 1, "stop": 20},
+      "source_path": "exercises/practice/nth-prime/nth_prime_test.py",
+      "observations": [
+        {"case_id": "first_twenty_primes_01", "input": 1, "output": 2},
+        {"case_id": "first_twenty_primes_02", "input": 2, "output": 3},
+        {"case_id": "first_twenty_primes_03", "input": 3, "output": 5},
+        {"case_id": "first_twenty_primes_04", "input": 4, "output": 7},
+        {"case_id": "first_twenty_primes_05", "input": 5, "output": 11},
+        {"case_id": "first_twenty_primes_06", "input": 6, "output": 13},
+        {"case_id": "first_twenty_primes_07", "input": 7, "output": 17},
+        {"case_id": "first_twenty_primes_08", "input": 8, "output": 19},
+        {"case_id": "first_twenty_primes_09", "input": 9, "output": 23},
+        {"case_id": "first_twenty_primes_10", "input": 10, "output": 29},
+        {"case_id": "first_twenty_primes_11", "input": 11, "output": 31},
+        {"case_id": "first_twenty_primes_12", "input": 12, "output": 37},
+        {"case_id": "first_twenty_primes_13", "input": 13, "output": 41},
+        {"case_id": "first_twenty_primes_14", "input": 14, "output": 43},
+        {"case_id": "first_twenty_primes_15", "input": 15, "output": 47},
+        {"case_id": "first_twenty_primes_16", "input": 16, "output": 53},
+        {"case_id": "first_twenty_primes_17", "input": 17, "output": 59},
+        {"case_id": "first_twenty_primes_18", "input": 18, "output": 61},
+        {"case_id": "first_twenty_primes_19", "input": 19, "output": 67},
+        {"case_id": "first_twenty_primes_20", "input": 20, "output": 71}
+      ],
+      "candidate_ids": ["reference", "index_shift_plus_one"]
+    }
+  ]
+}

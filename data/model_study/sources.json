@@ -1,0 +1,575 @@
+{
+  "revision": "0e7ad9d91c40694dd156e464f38aa7d3ace83735",
+  "models": {
+    "Qwen": [
+      {
+        "dataset": "CodeContests",
+        "chunk": 0,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeContests_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeContests_chunk_0.json",
+        "size": 11691143,
+        "sha256": "17f1cfc64d19ed27e41f45f902ba05a5b96045a019428dba574a31dfe2bfd533"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 1,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeContests_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeContests_chunk_1.json",
+        "size": 13230617,
+        "sha256": "5dea21f392ca4074f02c94c567ba04bb716cdb9ce6b7f4fbbccc793a8f40f5c6"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 2,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeContests_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeContests_chunk_2.json",
+        "size": 11621733,
+        "sha256": "e64e77f85103eb14160a0a62e567a2c81f8d328981eed2869c54effca356f1b6"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 3,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeContests_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeContests_chunk_3.json",
+        "size": 16902817,
+        "sha256": "22dc076648b80d60d736329c33e939900abc40a7e0a2c74564b08e1700b355ac"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 4,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeContests_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeContests_chunk_4.json",
+        "size": 11165714,
+        "sha256": "85805bb21ce001485afc74a8f0241305304e49c7eccee224fa4e7b8479f5547d"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 0,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_0.json",
+        "size": 75656481,
+        "sha256": "7b1c765ba411dfb2a1445ecda6e9432150f9a8cc1b3e00138e6d0c1d36d9bd91"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 1,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_1.json",
+        "size": 63867367,
+        "sha256": "fa7b651b2da464c7e639742cb1eadd4dbcdd30ec90a1f2a1fbaf619a17a97cbd"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 2,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_2.json",
+        "size": 63554055,
+        "sha256": "8fb3f9dd4976fb90ea158744a2350440a60d3881ada86390bb7c5966da8cdafb"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 3,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_3.json",
+        "size": 111042960,
+        "sha256": "ab9b1d436415604a66b256e6aa2c1a4df9fc6a5a7a2bab2e34a7501db3c787a8"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 4,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_4.json",
+        "size": 726214228,
+        "sha256": "6420351304c72a519c1833418bacdad9c0ed44daa4d883e30bcec634adbbee31"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 5,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_5.json",
+        "size": 584907937,
+        "sha256": "0e1c2bb26026fb35a2d9968c2d6e77d5101a9609980999e7cef0231275a71a33"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 6,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_6.json",
+        "size": 673315451,
+        "sha256": "2f046c6c4996643357cb72f9471a83d5cf6a70a664feff8dad750dee096bd9c4"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 7,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_7.json",
+        "size": 549990212,
+        "sha256": "f13bece5e4ae9f2a87833ccae87b01da8293fb7f0f32467a8854503e0ff6edc4"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 8,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_8.json",
+        "size": 973199321,
+        "sha256": "920e6e8e5d822448a664a39b0589e5c8bcca0714cf8fac048fe3eb51979ee2f1"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 9,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_9.json",
+        "size": 396422442,
+        "sha256": "b5e22eeb568a332291bf157ca0f80346a583d90ef8c6485f2ae11e3ff0473c09"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 10,
+        "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveCodeBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveCodeBench_chunk_10.json",
+        "size": 30539954,
+        "sha256": "d9e4de8e85d621385f705bc6ae4931ed73a5b469a4e439ee07e6b71e8672cca8"
+      }
+    ],
+    "ReasonFlux": [
+      {
+        "dataset": "CodeContests",
+        "chunk": 0,
+        "path": "temp_data/main/CURE-7B/CURE_CodeContests_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeContests_chunk_0.json",
+        "size": 11815656,
+        "sha256": "9b09a825dae6a60a890a667597952a10a5abe50ce50d81c4edc1b69774377e3a"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 1,
+        "path": "temp_data/main/CURE-7B/CURE_CodeContests_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeContests_chunk_1.json",
+        "size": 13372087,
+        "sha256": "4cbd0acaa4c54a57fa2aa4a4b9b70f6a500387cd4421bc63522c720183d63d4f"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 2,
+        "path": "temp_data/main/CURE-7B/CURE_CodeContests_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeContests_chunk_2.json",
+        "size": 17581176,
+        "sha256": "c1745bf303d9031efd9b0856c360ac9f4e464297615a55dd5e07320c910c2299"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 3,
+        "path": "temp_data/main/CURE-7B/CURE_CodeContests_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeContests_chunk_3.json",
+        "size": 15919067,
+        "sha256": "6e8f6e671dda3fca9cd79901cb450df651646cec92fe022b1861bf57bfa67555"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 4,
+        "path": "temp_data/main/CURE-7B/CURE_CodeContests_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeContests_chunk_4.json",
+        "size": 12144181,
+        "sha256": "e4273ce40923bd22de7855cd94bbdc934f56369512c94d57e70bb9e6f575a7b3"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 0,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_0.json",
+        "size": 75308888,
+        "sha256": "569b9e84b2d21702db9435978777ed7b8b28dfd6ed3c1d4cfd1e312c8e379b7a"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 1,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_1.json",
+        "size": 63055885,
+        "sha256": "73841f56f24ab6738cbdfb05468b9c31a7caad2ae676553ff568d97881511f4a"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 2,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_2.json",
+        "size": 62866413,
+        "sha256": "c86216ea8915fd0d04c081935e58ef24e778e442602cf088efce837ac3606ec5"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 3,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_3.json",
+        "size": 111190551,
+        "sha256": "14e0eb80c721842d395a6a4a30e80e0229e6287af351368057f4d193e991331d"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 4,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_4.json",
+        "size": 726695987,
+        "sha256": "8c05dc304fee90cb6acf16d38830f51387f94cc507a7fb571561178c82e4d84d"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 5,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_5.json",
+        "size": 584431487,
+        "sha256": "7925bf6e8bd48f9f1e0e451e1aead3932f27c3dfc1bd8ee9cfb7efdedce0a5d7"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 6,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_6.json",
+        "size": 672472908,
+        "sha256": "2c5404b57c902bdbd0bc58104c7865c6039e822497269a36eb65fd7b6c095644"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 7,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_7.json",
+        "size": 549841364,
+        "sha256": "ff99d0e2b870abfe0e3f262330dde3a425204a8832e598fb91619fbe393bdf7d"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 8,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_8.json",
+        "size": 982721724,
+        "sha256": "7af95eb24cfbc0b6f0d24bb7a67592f2b1bfd9a70b4afa410d8f1c624f80bc2b"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 9,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_9.json",
+        "size": 398393918,
+        "sha256": "adfbb779b6abda78cb27b6fded2f0b8a6e957c5daf985a6d669e993289dc2471"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 10,
+        "path": "temp_data/main/CURE-7B/CURE_LiveCodeBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveCodeBench_chunk_10.json",
+        "size": 33635873,
+        "sha256": "7a4711aa6b06f51ad10f2fb3da4692a33bd93005dfe258b2a97d3509c16a9329"
+      }
+    ],
+    "AZR": [
+      {
+        "dataset": "CodeContests",
+        "chunk": 0,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_CodeContests_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeContests_chunk_0.json",
+        "size": 15484140,
+        "sha256": "b86773b9f8748ef81b8a1242224a58d64d2c754b516e8853d10641d91e01ef75"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 1,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_CodeContests_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeContests_chunk_1.json",
+        "size": 14506116,
+        "sha256": "77dd0e529be310956c595334b604151da5ef905ded69b4d8b2805e2985a64ee6"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 2,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_CodeContests_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeContests_chunk_2.json",
+        "size": 15763091,
+        "sha256": "d3e205e44c0a9309c613d71b67c933580b0c06a0cf1a260babe0fb848d16702d"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 3,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_CodeContests_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeContests_chunk_3.json",
+        "size": 15974397,
+        "sha256": "26dce50cf639e4ee0fa4cc6b1a3c9c3f43f5ea3f3cf762455dda0f21022958ab"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 4,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_CodeContests_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeContests_chunk_4.json",
+        "size": 13603203,
+        "sha256": "19c1f012d63679b6ee0b3814ca55de54fa9da15fc3c135e3d91a482c0f8b3271"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 0,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_0.json",
+        "size": 78789690,
+        "sha256": "dd6ede9a324d1cd15a5e710199914db90ec58ca23adbb941814dec9df782020c"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 1,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_1.json",
+        "size": 65660604,
+        "sha256": "b827d326a711ea5b06e9537e9855099bf3994184fbdeb4264fe7540c39619ebd"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 2,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_2.json",
+        "size": 66875094,
+        "sha256": "765d0b40f6d23ace24cdbee1ad52d67e3b4e546366f3496da7c41ab135ceb7f8"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 3,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_3.json",
+        "size": 113009067,
+        "sha256": "db2486a1625deef56daf1d0b35e3b5f0b39bbd1920a0d5456453416f2d8dcbd0"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 4,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_4.json",
+        "size": 728628116,
+        "sha256": "bfa372e3cd4cd5d65aef1482218f301a7f0ac140c20e6e8c8960c353752d7910"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 5,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_5.json",
+        "size": 585285690,
+        "sha256": "8b501dff22a801c2e211aee6040e75fa70e23b4dd54df90d83150671c6868fab"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 6,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_6.json",
+        "size": 674165784,
+        "sha256": "c76c4ab49b40018b6346aff2c628da84053e93ae13573bdbfa2cd7dc8e1fb0f8"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 7,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_7.json",
+        "size": 552383987,
+        "sha256": "a6dab6888cb4ead532c36fd4de2f0a01ef5290072e16dbc16cd958573338ae49"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 8,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_8.json",
+        "size": 972131757,
+        "sha256": "9aac0cf311b819c785eec053b9eabcfabd9084d28f954b1de7cf0f77bfca3080"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 9,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_9.json",
+        "size": 400191203,
+        "sha256": "f68e1f847394cd4cac0ee6b9714a8d5edcd6a34b348b33f166bbe9ae92826ca6"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 10,
+        "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveCodeBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveCodeBench_chunk_10.json",
+        "size": 35880934,
+        "sha256": "c0292d9d1cf21e289a06513cd68f74a7826572174ff1662085415e4bf3a5f8e2"
+      }
+    ],
+    "Seed": [
+      {
+        "dataset": "CodeContests",
+        "chunk": 0,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CC_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeContests_chunk_0.json",
+        "size": 11279362,
+        "sha256": "314ab9c876d259f11e4270e8501a468e66e6723e1ffafdfc345886af05e87816"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 1,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CC_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeContests_chunk_1.json",
+        "size": 12027325,
+        "sha256": "57cdb06085298f914802f38ac77b4f420b65702e261fe6f2ae85563961561a1e"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 2,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CC_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeContests_chunk_2.json",
+        "size": 10918315,
+        "sha256": "888e7b9566034adaade9ba095eb1c17a099dcfdbfe2943c5ee947d476c2625a4"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 3,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CC_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeContests_chunk_3.json",
+        "size": 15148022,
+        "sha256": "97d5294777f822df38fcfd0f7b50412729ab25e6629edd6ecd8eba096c416470"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 4,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CC_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeContests_chunk_4.json",
+        "size": 10569119,
+        "sha256": "c981af72b433a2508d3adfeb8dd02c6997af35431dd2e70a814d606e9985bb5b"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 0,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_0.json",
+        "size": 75032433,
+        "sha256": "033b4351d08533546a399e7ba4e213d3011b2c345a3fe20c027fc99e7e1554ad"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 1,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_1.json",
+        "size": 62831648,
+        "sha256": "502493276a38a89fa87c72bd80e8fc87e2198d1ee17061a9dc4e98455c43f5e1"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 2,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_2.json",
+        "size": 62773147,
+        "sha256": "1446b730c3edbc3094e89fb650888e3fed48b2f16a4be3ad68c9e8b9e1fc16b4"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 3,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_3.json",
+        "size": 109714350,
+        "sha256": "baaee0047f69e8c9d527e36da20c1cf78fc547cdf019877b1a2ca67370979225"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 4,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_4.json",
+        "size": 725291193,
+        "sha256": "d0e65fdf486db58ba5d2d95c752ac200167640eb22ed495f674ff652df73e22b"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 5,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_5.json",
+        "size": 582640643,
+        "sha256": "386787b175470201f096aff31f603ba2955fd279a76b48231178d85926229fa5"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 6,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_6.json",
+        "size": 672608942,
+        "sha256": "23ddf868d1d6152b0b429515b613f51715dfc45d71cb8301fc7afc36d07f6f54"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 7,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_7.json",
+        "size": 548648154,
+        "sha256": "5113736b40cf750cfdaf0cc1c41df42e9c482b1cdd39402549908389d4f2dee5"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 8,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_8.json",
+        "size": 970828290,
+        "sha256": "3395cee754264e58dae7be740759bfb5d98559ab8531b1b64cbba43504675899"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 9,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_9.json",
+        "size": 398373485,
+        "sha256": "59a7bb3eb519db48fdd9f90a5cda64dc47a34c09fc27b491f50ae763544f38fd"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 10,
+        "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LCB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveCodeBench_chunk_10.json",
+        "size": 35675812,
+        "sha256": "9198d3628bf97011b56ac11c8e71ab83b2ea84f0bfdba4f91a6b1b44a4a6a293"
+      }
+    ],
+    "DeepSeek": [
+      {
+        "dataset": "CodeContests",
+        "chunk": 0,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_CC_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeContests_chunk_0.json",
+        "size": 11803621,
+        "sha256": "71d1376054a89be10fd5b9693892c625d330fa32aed0103a23f9f3655f173d94"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 1,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_CC_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeContests_chunk_1.json",
+        "size": 13579617,
+        "sha256": "ab27ef109321cb67805e1e13d350e32fb3667be3e9c453e992c355c7a6492b65"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 2,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_CC_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeContests_chunk_2.json",
+        "size": 11776001,
+        "sha256": "867cf454beb6da64d69f38b3e794994e7143a8eaa5b9c17111b0ab78356c5e82"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 3,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_CC_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeContests_chunk_3.json",
+        "size": 15568968,
+        "sha256": "587bea2a71c7c5ccdf0a81a7840c0225874776ccd58618f77a2ecf28a5b84216"
+      },
+      {
+        "dataset": "CodeContests",
+        "chunk": 4,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_CC_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeContests_chunk_4.json",
+        "size": 11979133,
+        "sha256": "a6a9381a217f698465f1d71e94d8aa94cb77712f214ec3bdfb11aeab5eb12d61"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 0,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_0.json",
+        "size": 76012495,
+        "sha256": "7251d0b808930c267cfb22c4a06a6439944d9fe07147eed0952d7be75d6eff83"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 1,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_1.json",
+        "size": 63436263,
+        "sha256": "0be8ef30700e87172d8782e489dd3209d606ebf4f81d54855c1b2422dae4989d"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 2,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_2.json",
+        "size": 63496481,
+        "sha256": "3547b2e38f99cd9ddeecd6109fc1757203948a18c3a014013a78288720a43e2b"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 3,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_3.json",
+        "size": 111308150,
+        "sha256": "d131a4daf1dd18173157ca642263845c7f37de59f6bd789ff3e43c5e92d40010"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 4,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_4.json",
+        "size": 727391259,
+        "sha256": "db6d5211a7abb8801c9ab4521906a5fc8ed10595cd9a0234fbc2d4acf35f7cd3"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 5,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_5.json",
+        "size": 584052912,
+        "sha256": "7a0a7db107f280991b1a8d6d063ef9d79147462afb0de979c063f89124674083"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 6,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_6.json",
+        "size": 673039141,
+        "sha256": "4bb4793e9461ab699ddbe938b91f54bf8a0efa8f25f1ec8742e7bf64786ce3af"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 7,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_7.json",
+        "size": 550088699,
+        "sha256": "41d0be6892720d2edf6425258afa7d925a7da0eeeee799573ddc54d9caf0d887"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 8,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_8.json",
+        "size": 971479007,
+        "sha256": "ed4ecbd6ddf0c4acb21e726fbd19a2e407eded1df50ffd7d5bbad16cdc8854d6"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 9,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_9.json",
+        "size": 399385380,
+        "sha256": "28258cc0f2e6f02bf17e50c13269909e41a1d04cff55e1139f5330cc396f448c"
+      },
+      {
+        "dataset": "LiveCodeBench",
+        "chunk": 10,
+        "path": "temp_data/main/Deepseek-16B/DS_16B_LCB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveCodeBench_chunk_10.json",
+        "size": 39187095,
+        "sha256": "4e2d3252131d386046550cb7124f650619a2e64a739ce69480a3d97d4bae1f3f"
+      }
+    ]
+  }
+}

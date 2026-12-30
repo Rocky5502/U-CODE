@@ -7,6 +7,20 @@
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.12-3776AB)](pyproject.toml)
 [![Study status](https://img.shields.io/badge/study-prospective%20%2F%20no%20real%20outcomes-555)](docs/RESEARCH_PROTOCOL.md)
 
+**Which test should we run next?** The [offline test selection study](docs/TEST_SELECTION.md)
+compares disagreement, random choice and position rules on recorded outcomes
+from five models. The [finite-contract example](docs/FRAMEWORK_QUICKSTART.md)
+shows how to select one test and then score it against a paired reference.
+Both run on a CPU with no API calls.
+
+```sh
+export PYTHONPATH=src
+python -m scripts.replay_testing_study --workers 4
+```
+
+The command rebuilds 44 reports in `dist/study/` and checks their digests.
+The original repair and release project below has its own prospective protocol.
+
 > **Research prototype — not a validated repair agent.** U-CODE studies whether an LLM coding agent should **generate/repair another candidate** or **acquire additional correlated evidence** about candidates, then **release or abstain**, under independently constrained resources. No measured real-task U-CODE improvement, task admission, risk guarantee or six-model benchmark is claimed.
 
 **Target venue:** Springer *Automated Software Engineering*, special issue

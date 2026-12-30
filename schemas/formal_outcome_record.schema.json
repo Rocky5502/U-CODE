@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ucode:schema:formal-outcome-record:1.0",
+  "title": "U-CODE evaluator-only end-to-end outcome",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["assignment_id", "pair_id", "group_id", "task_id", "split", "is_correct", "oracle_source", "oracle_independently_audited", "oracle_receipt_sha256", "adjudication_status"],
+  "oneOf": [
+    {"properties": {"adjudication_status": {"const": "adjudicated"}, "is_correct": {"type": "boolean"}}},
+    {"properties": {"adjudication_status": {"const": "execution_failure"}, "is_correct": {"const": false}}},
+    {"properties": {"adjudication_status": {"enum": ["missing_oracle", "disputed"]}, "is_correct": {"type": "null"}}}
+  ],
+  "properties": {
+    "assignment_id": {"type": "string", "minLength": 1},
+    "pair_id": {"type": "string", "minLength": 1},
+    "group_id": {"type": "string", "minLength": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "split": {"enum": ["train", "calibration", "test"]},
+    "is_correct": {"type": ["boolean", "null"]},
+    "oracle_source": {"type": "string", "minLength": 1},
+    "oracle_independently_audited": {"type": "boolean"},
+    "oracle_receipt_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "adjudication_status": {"enum": ["adjudicated", "execution_failure", "missing_oracle", "disputed"]}
+  }
+}

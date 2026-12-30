@@ -1,0 +1,487 @@
+{
+  "AZR": [
+    {
+      "blobId": "8ec0b28662599c9f4e0b4460b6f5b7bdd10dd501",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "f7782ad681ee93d533c25ea71b3b71ccc8974c212e5cde83c31ad272df8934dc",
+        "size": 61263365
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_0.json",
+      "size": 61263365
+    },
+    {
+      "blobId": "3e4fa8c97ed956b7c2977698e76dc823f3ae72ef",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "06ff6a3650c3692f9e03cedb22bf15d59c717bcc3aa1560ca94dacde5816a425",
+        "size": 14748864
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_1.json",
+      "size": 14748864
+    },
+    {
+      "blobId": "0165b5452a6428eb5d8f91568984cefd6bc8cb80",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "1b54d5f214609e0824f1dc94c9ea499cc27db1a530c63fdb2e10b8950a86a779",
+        "size": 27547243
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_2.json",
+      "size": 27547243
+    },
+    {
+      "blobId": "ad1babdd23800a53a59c48c7a03ac508a5a90d47",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "64797fded3b10c4121dbdbd71b22dc48f553695a851f47c5831027133a977d6d",
+        "size": 14853537
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_3.json",
+      "size": 14853537
+    },
+    {
+      "blobId": "8d4c2572a28f9c585caaf0e477d628e9d8374741",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "adaac77f10a41a94eb51a3ba1a1d8beeb431d8639a8a7d282c909fdf2bafe537",
+        "size": 15598756
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_4.json",
+      "size": 15598756
+    },
+    {
+      "blobId": "be8dbe61fc9ed0a8a66c87703610dc9fc2b83815",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "e5eba29876b89844fd922ac332c288de5924fb9542d1cdd784d7815d9fcd5000",
+        "size": 35926043
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_5.json",
+      "size": 35926043
+    },
+    {
+      "blobId": "b8760916546f782989acba9b62eea393fe29adf7",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "78ec7145fd3dd38f072c8b449ea1032293e25bb2b1f87971ea5cbb06a43f00be",
+        "size": 18560153
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_6.json",
+      "size": 18560153
+    },
+    {
+      "blobId": "8f464677f1e8058c8eb2b4d792de56ab120835c1",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "1607d2bd61d9481853d89ead70e0d455d685fd304fbfe66d08b305a74bb33086",
+        "size": 28224593
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_7.json",
+      "size": 28224593
+    },
+    {
+      "blobId": "cca7d932cf81a2997cf1d58ad38ca7e5e85bfbc4",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "f86468f20a5beb7de4dd4ce5a1c39e5c10766ad9f5b7ee86c0ad85b3ff06b5be",
+        "size": 15489769
+      },
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_8.json",
+      "size": 15489769
+    },
+    {
+      "blobId": "41c29aa6989bff70187beb59685456c9a2887143",
+      "rfilename": "temp_data/main/Abzero-14B/AbZero_Coder_CodeForces_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_CodeForces_chunk_9.json",
+      "size": 5416109
+    }
+  ],
+  "DeepSeek": [
+    {
+      "blobId": "acb049a6b0781994dab12c6963d9e01918fb7926",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "7201e7ee88db8618f533c7f5e2f91c44f9e3ee9a0c576aa68d0d8fa8575b091d",
+        "size": 61115609
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_0.json",
+      "size": 61115609
+    },
+    {
+      "blobId": "81b441d76d54f066ee9ed0388e1ff831bb7e2ce6",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "aea60e4f23e99480f78a40164905e53b61383e88187740c23398c7abb86a1897",
+        "size": 14627910
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_1.json",
+      "size": 14627910
+    },
+    {
+      "blobId": "e33f31993b4ae63350b38b1bf3d9d9715c986bd0",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "3a2a9e1d2c7880e6f482f63f438d7dbc0a499b5c1951880f2769ecc6f699ce61",
+        "size": 24438758
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_2.json",
+      "size": 24438758
+    },
+    {
+      "blobId": "6a8e69a99705aca1fa7ab9d8cf7ac5b24a927614",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "393caf86202db8878091e09314b4e40aadf38587c89290d4a7ca94e75d1fe7c0",
+        "size": 13692802
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_3.json",
+      "size": 13692802
+    },
+    {
+      "blobId": "b425d1abbf608c6b1cb3eb87939668f39631d6ce",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "f188b3765dc3fa5ed7917236b1737d9fb4834d4de20e3450a05cf8722aaf5cfe",
+        "size": 13888286
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_4.json",
+      "size": 13888286
+    },
+    {
+      "blobId": "1ecc2346601713abc53ba269dd9165f16d071297",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "47a4ff1f94d31b44dcc48a30216854d00703793b9282353e000413a1d918953c",
+        "size": 34482249
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_5.json",
+      "size": 34482249
+    },
+    {
+      "blobId": "d15f7d468d8c013b08d7dc86d983c6592140a271",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "9ec0dd262e8f22c29ae7f195e2bfec8eece02cb6775dcfb210194b18fa307e81",
+        "size": 18607317
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_6.json",
+      "size": 18607317
+    },
+    {
+      "blobId": "4d3ba3c0ab2f87725d8510ee6a9ab7fe8e9dc4da",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "c8ee38be02c9a474e4760f42ed8040eaf1f5eb5b58730211e643c496823e9b3e",
+        "size": 26948183
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_7.json",
+      "size": 26948183
+    },
+    {
+      "blobId": "cb82b0cef05e75790ca54777b95ab0c37c45a2e7",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "744b3d06150ca7471f436b87bbfaba2907e73c3be8df5ea7c6869bfea0019ccb",
+        "size": 14355527
+      },
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_8.json",
+      "size": 14355527
+    },
+    {
+      "blobId": "fe1f21948986a5e5d965b146218a06312bd83df4",
+      "rfilename": "temp_data/main/Deepseek-16B/DS_16B_CF_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_CodeForces_chunk_9.json",
+      "size": 5068490
+    }
+  ],
+  "Qwen": [
+    {
+      "blobId": "76004e3a287f0530aed52c1170cffe728faf8f42",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "88735fdcaf9f0c7383d3a14a16ae5b21c4aa93cc94e8ec3dcd72a05f2bbc568c",
+        "size": 60426439
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_0.json",
+      "size": 60426439
+    },
+    {
+      "blobId": "2639b3154312409e6aafb47ddd547cca2d2066bb",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "02142f4cca6a8b318f2a90873e1b83d591f49d88863bd54d122dcd303f648f39",
+        "size": 14049717
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_1.json",
+      "size": 14049717
+    },
+    {
+      "blobId": "a4068ba8f736bbb081155bf6f43c2a26f7433bd1",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "d32a85834159a5aad46d51b85da1acf301430bde0429437512aa8ef0a49b3e39",
+        "size": 23973489
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_2.json",
+      "size": 23973489
+    },
+    {
+      "blobId": "437218bbda9e00ef2e4e77cfe65228cb21a029e1",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "34faec7350b764ab5f9b8f2d36942ef23916a0f150a429a2a3376955be90ed77",
+        "size": 13093277
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_3.json",
+      "size": 13093277
+    },
+    {
+      "blobId": "a2d1b707aa98305e5c27461fd67ddcdab440ed44",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "82bed3fc5ca7ce9a3f810beb71f55220b97dbeadc03748142383fc66a52204a7",
+        "size": 13699097
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_4.json",
+      "size": 13699097
+    },
+    {
+      "blobId": "23d7e6934a606dadcabd7d4cde11e2198ec37844",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "334c5911073b7ebd14805b4831ec64dba0b7c3149c964551fbf2b166681527bf",
+        "size": 32668198
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_5.json",
+      "size": 32668198
+    },
+    {
+      "blobId": "7f3dc25025947f9b5b26c67d4447114b6cec4fd7",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "4dfc465ba2ca299ab9f740fbd68b052dae00d4e006f5788cb4f6fd89d61aeee0",
+        "size": 17791297
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_6.json",
+      "size": 17791297
+    },
+    {
+      "blobId": "97da07d8ab7f52b84d73e93610920b9b30294926",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "aa7c5b23f6f2c5b530a0eea6fe34c867c3cabb56fe266cd559e5fccff06dd136",
+        "size": 26556759
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_7.json",
+      "size": 26556759
+    },
+    {
+      "blobId": "45c7fd7f1941a1513c94fe2ecf774f062328e679",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "c4d068c757602d9824cfa6971ffc978c6b2e2ee043d52c34216a0a68a6b70fea",
+        "size": 13602152
+      },
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_8.json",
+      "size": 13602152
+    },
+    {
+      "blobId": "e74a84c11f1b0c02c12ebf995432b9f7bc7814a4",
+      "rfilename": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_CodeForces_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_CodeForces_chunk_9.json",
+      "size": 5453809
+    }
+  ],
+  "ReasonFlux": [
+    {
+      "blobId": "f0698336adadfc354e560f1d7009c9a792c7c34f",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "a4914b79b45cbdec250bb20904608be5e83d1590ec28e2ada66bc482a01b389d",
+        "size": 60353842
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_0.json",
+      "size": 60353842
+    },
+    {
+      "blobId": "03905ade5d34d9973c880d307937f5ded96e4782",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "3f96696876ce9580b4d760ba5bcbe7fcb0040daf55993c8161ccb8aaa501025a",
+        "size": 13404804
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_1.json",
+      "size": 13404804
+    },
+    {
+      "blobId": "e1517cb1ab1ac9223e8df26018e31612546cddc7",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "0dc59c61d724c9a48e895fc272b190a9c41ae32e767422df1d22c039b363f4b7",
+        "size": 23952400
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_2.json",
+      "size": 23952400
+    },
+    {
+      "blobId": "41256a98db65995cb660e5fe3bb6c5b9a73967c0",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "e82fc7fe06aeca31fe14e428218ba78f0006fd0c34022d88dac3b198b297fab6",
+        "size": 12815888
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_3.json",
+      "size": 12815888
+    },
+    {
+      "blobId": "0a14ee07e05e94e976d3d531d5b5128fd82f5f82",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "0c906cdbfc8d82b70e6b545df9e98668e795b738e2ed3299e1d497bfb140eeef",
+        "size": 13369644
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_4.json",
+      "size": 13369644
+    },
+    {
+      "blobId": "cfbd61e3337fb02b0b98673fb055ab9af3502f04",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "8e21cd36def7fa8e76c53af2cc6664f342a41d5eb26c43ca3962e5bf46ddf640",
+        "size": 34606804
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_5.json",
+      "size": 34606804
+    },
+    {
+      "blobId": "fa9c3e1b223addf10d1fdf18d82b3054e666443d",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "f7903cebb3008cffc4e86beb57d5420e0d37ddb02e59687e088c16fc28f5ab87",
+        "size": 17683768
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_6.json",
+      "size": 17683768
+    },
+    {
+      "blobId": "cd123e049cc5bd66b499c98c85b1fdea069b8103",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "cfd0f10534f5667d0e29837d6ca7c5a94903efddc0aac5aafa899c01737c1a50",
+        "size": 27526410
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_7.json",
+      "size": 27526410
+    },
+    {
+      "blobId": "25aa940fe908fa6a6ca6b5c008f13e89e1d1350d",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "bc538f20a256a1028b8399a05818f70ebbe774c4c6b64ea8188b14e6ac1b3c6f",
+        "size": 13245416
+      },
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_8.json",
+      "size": 13245416
+    },
+    {
+      "blobId": "96a6aed1d2dd52ef321f26814b6687944979775a",
+      "rfilename": "temp_data/main/CURE-7B/CURE_CodeForces_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_CodeForces_chunk_9.json",
+      "size": 4939316
+    }
+  ],
+  "Seed": [
+    {
+      "blobId": "e63f9678739b1b15b7b45974d117f2abe54873db",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "397a9d9d47332941a254808c1754bb247f76792c163371addbb92a8720045d4d",
+        "size": 58757588
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_0.json",
+      "size": 58757588
+    },
+    {
+      "blobId": "d0c0e6a35270c7ef07c439e9021ae070bf382b64",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "0d32721a711bc633e7d333f99a4deefe78203c98df70d7b39a6ab97c9a6d563a",
+        "size": 11858214
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_1.json",
+      "size": 11858214
+    },
+    {
+      "blobId": "e47b93ccb6ca3f76ee1e4546264b1421de068795",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "8e8df1c06a25e8536597cda46f9db16383d842b918a1bf55e59482b24749a46a",
+        "size": 22176884
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_2.json",
+      "size": 22176884
+    },
+    {
+      "blobId": "42a280ab0188805bd32699553f82ceb6c1ea00b4",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "eed127722fad05a91b8ec9f76050b4a2e458ad10d3cf618ccf674d8401db31f8",
+        "size": 11467944
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_3.json",
+      "size": 11467944
+    },
+    {
+      "blobId": "3648710d210bac96dbf63f5b7bbc3e91be57dd36",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "d45bd523e62c265923ae9680975d2a90de8d718c67cb49d043194c0a506baba5",
+        "size": 11581230
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_4.json",
+      "size": 11581230
+    },
+    {
+      "blobId": "5e124ab0130e489b2da6fa26ca63e77e55b2c7b6",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "245701bfbb21545a121ecd2a53bd5c1fa5ea394b29cd5abced5b8187c2268b2c",
+        "size": 32073532
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_5.json",
+      "size": 32073532
+    },
+    {
+      "blobId": "a0b9fa324c50d0a18ab40b82bb234ad17c2bdb11",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "a6992f35b0e2fcda7a24d3fdd43d09d913f1d0328d6861126b1fcc4840f252d8",
+        "size": 16092965
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_6.json",
+      "size": 16092965
+    },
+    {
+      "blobId": "c2a6f704e883088b2a40e0d3bbccfb7cffe4b29c",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "c1b16ff3725695b41caf31520525e01380d3000f5aaa02625f1b447805719e71",
+        "size": 24823099
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_7.json",
+      "size": 24823099
+    },
+    {
+      "blobId": "d78c44f2eec5775a212d859a08a4c04f1aad12fa",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "749f4057a171ab0bebdb69f4672e83a3966baacbb60ba4c3c5b32d414b03f707",
+        "size": 11871556
+      },
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_8.json",
+      "size": 11871556
+    },
+    {
+      "blobId": "f7939ee1dc58d3cddfe83b97775d0d1e52742727",
+      "rfilename": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_CF_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_CodeForces_chunk_9.json",
+      "size": 4765830
+    }
+  ]
+}

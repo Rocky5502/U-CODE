@@ -1,0 +1,101 @@
+{
+  "revision": "0e7ad9d91c40694dd156e464f38aa7d3ace83735",
+  "files": [
+    {
+      "dataset": "CodeContests",
+      "chunk": 0,
+      "size": 11279362,
+      "sha256": "314ab9c876d259f11e4270e8501a468e66e6723e1ffafdfc345886af05e87816"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 1,
+      "size": 12027325,
+      "sha256": "57cdb06085298f914802f38ac77b4f420b65702e261fe6f2ae85563961561a1e"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 2,
+      "size": 10918315,
+      "sha256": "888e7b9566034adaade9ba095eb1c17a099dcfdbfe2943c5ee947d476c2625a4"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 3,
+      "size": 15148022,
+      "sha256": "97d5294777f822df38fcfd0f7b50412729ab25e6629edd6ecd8eba096c416470"
+    },
+    {
+      "dataset": "CodeContests",
+      "chunk": 4,
+      "size": 10569119,
+      "sha256": "c981af72b433a2508d3adfeb8dd02c6997af35431dd2e70a814d606e9985bb5b"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 0,
+      "size": 75032433,
+      "sha256": "033b4351d08533546a399e7ba4e213d3011b2c345a3fe20c027fc99e7e1554ad"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 1,
+      "size": 62831648,
+      "sha256": "502493276a38a89fa87c72bd80e8fc87e2198d1ee17061a9dc4e98455c43f5e1"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 2,
+      "size": 62773147,
+      "sha256": "1446b730c3edbc3094e89fb650888e3fed48b2f16a4be3ad68c9e8b9e1fc16b4"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 3,
+      "size": 109714350,
+      "sha256": "baaee0047f69e8c9d527e36da20c1cf78fc547cdf019877b1a2ca67370979225"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 4,
+      "size": 725291193,
+      "sha256": "d0e65fdf486db58ba5d2d95c752ac200167640eb22ed495f674ff652df73e22b"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 5,
+      "size": 582640643,
+      "sha256": "386787b175470201f096aff31f603ba2955fd279a76b48231178d85926229fa5"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 6,
+      "size": 672608942,
+      "sha256": "23ddf868d1d6152b0b429515b613f51715dfc45d71cb8301fc7afc36d07f6f54"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 7,
+      "size": 548648154,
+      "sha256": "5113736b40cf750cfdaf0cc1c41df42e9c482b1cdd39402549908389d4f2dee5"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 8,
+      "size": 970828290,
+      "sha256": "3395cee754264e58dae7be740759bfb5d98559ab8531b1b64cbba43504675899"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 9,
+      "size": 398373485,
+      "sha256": "59a7bb3eb519db48fdd9f90a5cda64dc47a34c09fc27b491f50ae763544f38fd"
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "chunk": 10,
+      "size": 35675812,
+      "sha256": "9198d3628bf97011b56ac11c8e71ab83b2ea84f0bfdba4f91a6b1b44a4a6a293"
+    }
+  ]
+}

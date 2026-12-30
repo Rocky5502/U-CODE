@@ -1,0 +1,6 @@
+# Optional dependency for the deterministic publication-figure pipeline.
+# Pin the direct rendering and numerical dependencies used for these vectors.
+# Transitive dependency/platform differences can still change output bytes.
+matplotlib==3.8.0
+# Matplotlib 3.8.0 binary wheels predate NumPy 2's ABI.
+numpy==1.26.4

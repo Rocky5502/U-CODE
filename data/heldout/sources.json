@@ -1,0 +1,410 @@
+{
+  "files": [
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_0.json",
+      "run": 0,
+      "sha256": "44e48cecab0252e50bee937db1a586c01818d976fc796b37f70e5a78b1a4b849",
+      "size": 184307707
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_1.json",
+      "run": 0,
+      "sha256": "08884ede0e7bdae3a327195fa2040a513e1c745857e4e7e7c2567ac6b8a1c6f0",
+      "size": 222826443
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_0/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_2.json",
+      "run": 0,
+      "sha256": "48db78b9cb41a326f61493289f0ab91efe4d899a6c81b2b7a1014eab5bf3f421",
+      "size": 203362981
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_0.json",
+      "run": 0,
+      "sha256": "5a03c32dff7818ef0141015a63984c02794e2de42c1e4895576881a105ea4563",
+      "size": 185239082
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_1.json",
+      "run": 0,
+      "sha256": "61bcffd3db39221d011de6fbc86e41a94e9705d3b874500a9efe8d9b14e9eaf5",
+      "size": 222734740
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_0/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_2.json",
+      "run": 0,
+      "sha256": "bcad0c30b6910821a53f4b7398a9285f210fc8c1ea6629c151034a340eee6fd1",
+      "size": 203416609
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_0.json",
+      "run": 0,
+      "sha256": "1bfa4f22aac194a1ad08d65456d19f2bae399f70b996b7dc162c818196c44094",
+      "size": 185687876
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_1.json",
+      "run": 0,
+      "sha256": "e34a0f903255efe75ff988b583ad618cb2375f78fcf2d942e88288cf7fba55b6",
+      "size": 223736015
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_0/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_2.json",
+      "run": 0,
+      "sha256": "3bd5a0921dd1ef3b277ddeed0d7a3584badc44b4d6160cc15fb1bb1963c12007",
+      "size": 204086833
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_0.json",
+      "run": 0,
+      "sha256": "07b2a966062233d6652d117e6632d2e266e71fb757696518d349319394caede9",
+      "size": 185279308
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_1.json",
+      "run": 0,
+      "sha256": "14dc3cdfe0b3d65da00b5908bd5f1b67d2aef20f865974e1b15f2fff2b7c125c",
+      "size": 225160356
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_0/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_2.json",
+      "run": 0,
+      "sha256": "fe7350cb07599340054c397e3da9cf7883ab7df638d7c6cc89c4da678a25fa2f",
+      "size": 205637491
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_0.json",
+      "run": 0,
+      "sha256": "218ef0960b5fb6b2bbfbc7bae60c8d9a2ad98f42a3fa45236e2d8cd7c38a121a",
+      "size": 187301951
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_1.json",
+      "run": 0,
+      "sha256": "2204330a849a3b18057f621d863f62fad53fe464cda730dce2a7a5da5b546b76",
+      "size": 225713571
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_0/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_2.json",
+      "run": 0,
+      "sha256": "2b631562355bb855f6f96ff75e8afa6c3dfec5041f3f1c3ce35ab478951e4872",
+      "size": 205457470
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_1/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_0.json",
+      "run": 1,
+      "sha256": "4d2328a1f7ba4cb4bdaa7cf4b8492e29b4e56fe9793944e0a98da53f6cb34b3f",
+      "size": 184586193
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_1/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_1.json",
+      "run": 1,
+      "sha256": "c489c9a198c2f3141aaca369615da49c3de6a277a01239059bafdaa57a522f84",
+      "size": 222766111
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_1/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_2.json",
+      "run": 1,
+      "sha256": "a9bb7eae8243d0afbab040a2b21914779865d8693f8b5acf0f8bbfca3dd16ff0",
+      "size": 203318560
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_1/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_0.json",
+      "run": 1,
+      "sha256": "aae3e99ce7ac8293b6cc203505095d1f541372fc10941259a08945ef3e79a075",
+      "size": 185315737
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_1/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_1.json",
+      "run": 1,
+      "sha256": "63174486566d24f0a3d45b2172793467916537e3f8a9f8366940fc996b39207d",
+      "size": 223589738
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_1/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_2.json",
+      "run": 1,
+      "sha256": "09058adaa23e9e98d10960695ddb3244066a5ba10d2f0b530ee9282dbffadc4f",
+      "size": 204301945
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_1/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_0.json",
+      "run": 1,
+      "sha256": "44ad78b61a89a41c265bdb80b9d776dbb9b3889f947d58f0eea137fe56ce4c7d",
+      "size": 185393562
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_1/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_1.json",
+      "run": 1,
+      "sha256": "2dc63db3a1f6cf3b51ad8123a26b5d15b21430f57debdea1f781a635ed3eaf86",
+      "size": 223407210
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_1/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_2.json",
+      "run": 1,
+      "sha256": "74cce7c30f051d9158b9efb4a1b0ce72c39a88fec19db4505ae996448ccdaa6a",
+      "size": 204379114
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_1/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_0.json",
+      "run": 1,
+      "sha256": "f99ae4db869d999c9b52b8547e6a128a030657551e140c3f43b2558633644a4a",
+      "size": 182532904
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_1/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_1.json",
+      "run": 1,
+      "sha256": "21d15784dd06c5dbf1b7f5d3425735ac6ab0b2f8e7709370d47be58f18b95742",
+      "size": 220171102
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_1/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_2.json",
+      "run": 1,
+      "sha256": "ea818f7d6c365f78b59cd0869a693fa9041265527a88a9bcb49d9e7b112ad025",
+      "size": 204094189
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_1/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_0.json",
+      "run": 1,
+      "sha256": "9b669c1565fd7c078a96bfc34e76804502c1ac167c467e2edb6cbf5627d59413",
+      "size": 194371376
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_1/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_1.json",
+      "run": 1,
+      "sha256": "a33cf6c858b84ebe985dd39a37585b826e4e7b5afb3a1747032d3ce05dbe1dce",
+      "size": 231865212
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_1/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_2.json",
+      "run": 1,
+      "sha256": "75e88f7c3e6abdf77c4962d176a9cb4d3a43734ed5200f10007fb5f6e9c54bbd",
+      "size": 207912384
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_2/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_0.json",
+      "run": 2,
+      "sha256": "7071b02d1969c8fa4c9fb1009ac0cc8080539aa24333f1a5daa7d0984f332ffe",
+      "size": 184442958
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_2/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_1.json",
+      "run": 2,
+      "sha256": "94844c720bffa3fdb89fbd00828b5ea0071e607e0886508dfa784808192c9900",
+      "size": 222814020
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "Seed",
+      "path": "temp_data/main/Seed-8B/ByteDance-Seed_Seed-Coder-8B-Instruct_LB_7b_2/outputs_results_eval_ByteDance-Seed_Seed-Coder-8B-Instruct_LiveBench_chunk_2.json",
+      "run": 2,
+      "sha256": "4b0fc0899aaafbfe5b53e371cab8af0cf58a3ed34eda566e5c2dce6446d17941",
+      "size": 202722308
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_2/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_0.json",
+      "run": 2,
+      "sha256": "9e8cafb89d91122113e7a09a8ae1073b945b2e089786b761240c606001d1f880",
+      "size": 185402698
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_2/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_1.json",
+      "run": 2,
+      "sha256": "d529f843df66477b6410ebdc2873092eca39a313bd8ee58baa19bdcfa6169588",
+      "size": 222849672
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "DeepSeek",
+      "path": "temp_data/main/Deepseek-16B/DS_16B_LB_2/outputs_results_eval_DeepSeek-Coder-V2-Lite-Instruct_LiveBench_chunk_2.json",
+      "run": 2,
+      "sha256": "d0225572363b2926c8d266946ecb5ee919ce2f3c4d82604a869cded3687c374a",
+      "size": 204174108
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_2/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_0.json",
+      "run": 2,
+      "sha256": "1bbc182102b8be6e762b6042ae51bad163044588c29081bbbf1028e719dd4555",
+      "size": 185865645
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_2/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_1.json",
+      "run": 2,
+      "sha256": "ccc05caad6e869410948e06cadfc56e94f6225a44d387e2c3ad2e9195b8bb99f",
+      "size": 223870916
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "Qwen",
+      "path": "temp_data/main/Qwen2.5-7B-Coder-Ins/Qwen2_5_Coder_Instruct_LiveBench_7b_2/outputs_results_eval_Qwen_Qwen2.5-Coder-7B-Instruct_LiveBench_chunk_2.json",
+      "run": 2,
+      "sha256": "b528b7c3826e1e873225a49e21974642bebc972fcd471960c3d95e3dada358dc",
+      "size": 205001169
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_2/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_0.json",
+      "run": 2,
+      "sha256": "7ceb460c8a7f03daf8d44a430807726b55ddefbaa1071c127aefc3e5efc5c016",
+      "size": 181666928
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_2/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_1.json",
+      "run": 2,
+      "sha256": "262b9405d681a7042694ebf9e4646eebf91f56bad676e609cd564afb122a8b1f",
+      "size": 219668786
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "ReasonFlux",
+      "path": "temp_data/main/CURE-7B/CURE_LiveBench_7B_2/outputs_results_eval_ReasonFlux-Coder-7B_LiveBench_chunk_2.json",
+      "run": 2,
+      "sha256": "275941978fd56c8ccb2b0c3bae94a6c2b58559d71fba0c1c6e0390120675a7eb",
+      "size": 203223320
+    },
+    {
+      "chunk": 0,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_2/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_0.json",
+      "run": 2,
+      "sha256": "3588d6ed84629e47321461e5e6751bb6e77c7c55151f808155e6ffe47e23dd45",
+      "size": 194681839
+    },
+    {
+      "chunk": 1,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_2/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_1.json",
+      "run": 2,
+      "sha256": "06d23e8bf9b0bda48a79037c92800901900ce6170fc63aab6ed1352e5c26af96",
+      "size": 230697893
+    },
+    {
+      "chunk": 2,
+      "dataset": "LiveBench",
+      "model": "AZR",
+      "path": "temp_data/main/Abzero-14B/AbZero_Coder_LiveBench_14b_2/outputs_results_eval_andrewzh_Absolute_Zero_Reasoner-Coder-14b_LiveBench_chunk_2.json",
+      "run": 2,
+      "sha256": "7ddc004a0d500fc973101b8a734b9b8e88dc012af09d5d1398cd4081a20f7ae8",
+      "size": 208797872
+    }
+  ],
+  "revision": "0e7ad9d91c40694dd156e464f38aa7d3ace83735"
+}
